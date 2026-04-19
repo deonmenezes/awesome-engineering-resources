@@ -1,0 +1,8 @@
+node_modules/
+.DS_Store
+scripts/.resources.mjs
+_site/
+.jekyll-cache/
+.jekyll-metadata
+.omc/
+.claude/

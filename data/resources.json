@@ -1,0 +1,4103 @@
+{
+  "branches": [
+    {
+      "slug": "foundations",
+      "name": "Universal Foundations",
+      "shortName": "Foundations",
+      "tagline": "Math, programming & interview prep every engineer needs",
+      "description": "The shared base layer for every engineering discipline: calculus, linear algebra, probability, problem-solving, programming fundamentals, and interview preparation. Seeded from Reddit's most-upvoted threads in r/learnmath, r/learnprogramming, and r/cscareerquestions.",
+      "heroImage": "https://images.unsplash.com/photo-1509228468518-180dd4864904?auto=format&fit=crop&w=1200&q=70",
+      "accent": "from-sky-500 to-indigo-600",
+      "topics": [
+        {
+          "slug": "math",
+          "name": "Math & Problem Solving",
+          "description": "Calculus, linear algebra, differential equations, probability.",
+          "image": "https://images.unsplash.com/photo-1635070041078-e363dbe005cb?auto=format&fit=crop&w=1200&q=70",
+          "links": [
+            {
+              "title": "MIT OpenCourseWare",
+              "url": "https://ocw.mit.edu/",
+              "platform": "MIT OCW",
+              "description": "2,500+ courses incl. Gilbert Strang's Linear Algebra (18.06).",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "Khan Academy",
+              "url": "https://www.khanacademy.org/",
+              "platform": "Official",
+              "description": "Best remediation for calculus, linear algebra, physics gaps. 180M global users.",
+              "difficulty": "Beginner",
+              "free": true
+            },
+            {
+              "title": "3Blue1Brown",
+              "url": "https://www.youtube.com/@3blue1brown",
+              "platform": "YouTube",
+              "description": "Visual intuition for linear algebra, calculus, neural nets. 6M+ subs.",
+              "difficulty": "Beginner",
+              "free": true
+            },
+            {
+              "title": "Professor Leonard",
+              "url": "https://www.youtube.com/@ProfessorLeonard",
+              "platform": "YouTube",
+              "description": "Full calculus lecture series, classroom pace. Reddit's top rec.",
+              "difficulty": "Beginner",
+              "free": true
+            },
+            {
+              "title": "The Organic Chemistry Tutor",
+              "url": "https://www.youtube.com/@TheOrganicChemistryTutor",
+              "platform": "YouTube",
+              "description": "The GOAT exam-cram channel — math, physics, stats, circuits. 10.5M subs.",
+              "difficulty": "Beginner",
+              "free": true
+            },
+            {
+              "title": "Dr. Trefor Bazett",
+              "url": "https://www.youtube.com/@DrTrefor",
+              "platform": "YouTube",
+              "description": "Math-education prize winner — clean calc, linear algebra, DiffEq.",
+              "difficulty": "Beginner",
+              "free": true
+            },
+            {
+              "title": "Numberphile",
+              "url": "https://www.youtube.com/@numberphile",
+              "platform": "YouTube",
+              "description": "Top math-breadth channel — Brady Haran interviews working mathematicians.",
+              "difficulty": "Beginner",
+              "free": true
+            },
+            {
+              "title": "Mutual Information",
+              "url": "https://www.youtube.com/@Mutual_Information",
+              "platform": "YouTube",
+              "description": "Crispest visual explainer for probability + information theory after 3B1B.",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "PatrickJMT",
+              "url": "https://www.youtube.com/@patrickJMT",
+              "platform": "YouTube",
+              "description": "Step-by-step calculus/algebra problem videos — r/learnmath staple.",
+              "difficulty": "Beginner",
+              "free": true
+            },
+            {
+              "title": "Zach Star",
+              "url": "https://www.youtube.com/@zachstar",
+              "platform": "YouTube",
+              "description": "Engineering-adjacent applied math — the 'major-choice' YouTuber.",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "Paul's Online Math Notes",
+              "url": "https://tutorial.math.lamar.edu/",
+              "platform": "Official",
+              "description": "Clean written references through differential equations.",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "Wolfram Alpha",
+              "url": "https://www.wolframalpha.com/",
+              "platform": "Tool",
+              "description": "The calculator every engineering student has tabbed open.",
+              "difficulty": "Beginner",
+              "free": true
+            },
+            {
+              "title": "Desmos",
+              "url": "https://www.desmos.com/",
+              "platform": "Tool",
+              "description": "Free graphing calculator — best for visualization + homework.",
+              "difficulty": "Beginner",
+              "free": true
+            },
+            {
+              "title": "Strang's Linear Algebra",
+              "url": "https://math.mit.edu/~gs/linearalgebra/",
+              "platform": "Book",
+              "description": "Math foundation for everything.",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "r/learnmath",
+              "url": "https://www.reddit.com/r/learnmath/",
+              "platform": "Reddit",
+              "description": "Active community for math questions and study advice.",
+              "difficulty": "Beginner",
+              "free": true
+            },
+            {
+              "title": "awesome-math",
+              "url": "https://github.com/rossant/awesome-math",
+              "platform": "GitHub",
+              "description": "Curated list of math resources for CS & engineering.",
+              "difficulty": "Intermediate",
+              "free": true
+            }
+          ]
+        },
+        {
+          "slug": "programming",
+          "name": "Programming Fundamentals",
+          "description": "The programming and tooling base every engineer uses.",
+          "image": "https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=1200&q=70",
+          "links": [
+            {
+              "title": "CS50 (Harvard)",
+              "url": "https://cs50.harvard.edu/x/",
+              "platform": "Official",
+              "description": "The best intro to CS on the planet — C, Python, SQL, web.",
+              "difficulty": "Beginner",
+              "free": true
+            },
+            {
+              "title": "MIT 6.0001 Python",
+              "url": "https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/",
+              "platform": "MIT OCW",
+              "description": "Rigorous Python foundations.",
+              "difficulty": "Beginner",
+              "free": true
+            },
+            {
+              "title": "The Missing Semester (MIT)",
+              "url": "https://missing.csail.mit.edu/",
+              "platform": "MIT OCW",
+              "description": "Shell, git, debugging, vim — tools class never teaches.",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "The Odin Project",
+              "url": "https://www.theodinproject.com/",
+              "platform": "Official",
+              "description": "Free full-stack curriculum — r/learnprogramming's most-loved path.",
+              "difficulty": "Beginner",
+              "free": true
+            },
+            {
+              "title": "freeCodeCamp",
+              "url": "https://www.freecodecamp.org/",
+              "platform": "Official",
+              "description": "Free certifications — web, data, Python, more. 11M YouTube subs.",
+              "difficulty": "Beginner",
+              "free": true
+            },
+            {
+              "title": "freeCodeCamp YouTube",
+              "url": "https://www.youtube.com/@freecodecamp",
+              "platform": "YouTube",
+              "description": "Hosts multi-hour full courses (Python for Everybody has 14M+ views).",
+              "difficulty": "Beginner",
+              "free": true
+            },
+            {
+              "title": "TeachYourselfCS",
+              "url": "https://teachyourselfcs.com/",
+              "platform": "Official",
+              "description": "r/cscareerquestions-endorsed plan — 9 subjects for a CS self-degree.",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "ossu/computer-science",
+              "url": "https://github.com/ossu/computer-science",
+              "platform": "GitHub",
+              "description": "Free CS curriculum mirroring an undergrad degree. 203k stars.",
+              "difficulty": "Beginner",
+              "free": true,
+              "stars": "203k"
+            },
+            {
+              "title": "Developer Roadmap",
+              "url": "https://github.com/kamranahmedse/developer-roadmap",
+              "platform": "GitHub",
+              "description": "Interactive role-based roadmaps. 353k stars.",
+              "difficulty": "Beginner",
+              "free": true,
+              "stars": "353k"
+            },
+            {
+              "title": "free-programming-books",
+              "url": "https://github.com/EbookFoundation/free-programming-books",
+              "platform": "GitHub",
+              "description": "Multilingual index of free programming books. 386k stars.",
+              "difficulty": "Beginner",
+              "free": true,
+              "stars": "386k"
+            },
+            {
+              "title": "project-based-learning",
+              "url": "https://github.com/practical-tutorials/project-based-learning",
+              "platform": "GitHub",
+              "description": "Build-X-from-scratch tutorials. 264k stars.",
+              "difficulty": "Intermediate",
+              "free": true,
+              "stars": "264k"
+            },
+            {
+              "title": "The Coding Train",
+              "url": "https://www.youtube.com/@TheCodingTrain",
+              "platform": "YouTube",
+              "description": "NYU prof — creative coding, p5.js, genetic algorithms.",
+              "difficulty": "Beginner",
+              "free": true
+            },
+            {
+              "title": "Fireship",
+              "url": "https://www.youtube.com/@Fireship",
+              "platform": "YouTube",
+              "description": "'100 Seconds of X' — rapid framework literacy. 3.8M subs.",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "Tech With Tim",
+              "url": "https://www.youtube.com/@TechWithTim",
+              "platform": "YouTube",
+              "description": "Project-driven Python/JS tutorials — r/learnpython staple.",
+              "difficulty": "Beginner",
+              "free": true
+            },
+            {
+              "title": "CrashCourse Computer Science",
+              "url": "https://www.youtube.com/@crashcourse",
+              "platform": "YouTube",
+              "description": "40-episode CS overview by Carrie Anne Philbin.",
+              "difficulty": "Beginner",
+              "free": true
+            },
+            {
+              "title": "Automate the Boring Stuff",
+              "url": "https://automatetheboringstuff.com/",
+              "platform": "Book",
+              "description": "Al Sweigart's free Python book — r/learnprogramming classic.",
+              "difficulty": "Beginner",
+              "free": true
+            },
+            {
+              "title": "MDN Web Docs",
+              "url": "https://developer.mozilla.org/",
+              "platform": "Official",
+              "description": "The authoritative reference for HTML/CSS/JS.",
+              "difficulty": "Beginner",
+              "free": true
+            },
+            {
+              "title": "build-your-own-x",
+              "url": "https://github.com/codecrafters-io/build-your-own-x",
+              "platform": "GitHub",
+              "description": "Build your own OS, database, git, compiler. 300k+ stars.",
+              "difficulty": "Advanced",
+              "free": true,
+              "stars": "310k"
+            },
+            {
+              "title": "r/learnprogramming",
+              "url": "https://www.reddit.com/r/learnprogramming/",
+              "platform": "Reddit",
+              "description": "2M+ members — roadmaps, Q&A, resource crowd-sourcing.",
+              "difficulty": "Beginner",
+              "free": true
+            },
+            {
+              "title": "sindresorhus/awesome",
+              "url": "https://github.com/sindresorhus/awesome",
+              "platform": "GitHub",
+              "description": "Master index of every awesome list. 457k stars.",
+              "difficulty": "Beginner",
+              "free": true,
+              "stars": "457k"
+            }
+          ]
+        },
+        {
+          "slug": "interview-career",
+          "name": "Interview & Career Prep",
+          "description": "The canonical stack for landing a FAANG+ role — endorsed across r/cscareerquestions.",
+          "image": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1200&q=70",
+          "links": [
+            {
+              "title": "NeetCode",
+              "url": "https://neetcode.io/",
+              "platform": "Official",
+              "description": "Interview prep + structured DSA roadmap. Reddit's #1 DSA path.",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "LeetCode",
+              "url": "https://leetcode.com/",
+              "platform": "Official",
+              "description": "The canonical coding-interview platform — Blind 75 lives here.",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "coding-interview-university",
+              "url": "https://github.com/jwasham/coding-interview-university",
+              "platform": "GitHub",
+              "description": "Multi-month study plan to go from scratch to FAANG. 341k stars.",
+              "difficulty": "Intermediate",
+              "free": true,
+              "stars": "341k"
+            },
+            {
+              "title": "system-design-primer",
+              "url": "https://github.com/donnemartin/system-design-primer",
+              "platform": "GitHub",
+              "description": "The standard system-design study guide. 343k stars.",
+              "difficulty": "Intermediate",
+              "free": true,
+              "stars": "343k"
+            },
+            {
+              "title": "tech-interview-handbook",
+              "url": "https://github.com/yangshun/tech-interview-handbook",
+              "platform": "GitHub",
+              "description": "Curated interview prep incl. behavioral + negotiation. 139k stars.",
+              "difficulty": "Intermediate",
+              "free": true,
+              "stars": "139k"
+            },
+            {
+              "title": "ByteByteGo — System Design 101",
+              "url": "https://github.com/ByteByteGoHq/system-design-101",
+              "platform": "GitHub",
+              "description": "Visual system design explanations. 82k stars.",
+              "difficulty": "Intermediate",
+              "free": true,
+              "stars": "82k"
+            },
+            {
+              "title": "awesome-scalability",
+              "url": "https://github.com/binhnguyennus/awesome-scalability",
+              "platform": "GitHub",
+              "description": "Curated FAANG engineering-blog reads. 70.5k stars.",
+              "difficulty": "Advanced",
+              "free": true,
+              "stars": "70.5k"
+            },
+            {
+              "title": "Hello Algo",
+              "url": "https://github.com/krahets/hello-algo",
+              "platform": "GitHub",
+              "description": "Animated DSA book in Python/C++/Java/Go/JS. 125k stars.",
+              "difficulty": "Beginner",
+              "free": true,
+              "stars": "125k"
+            },
+            {
+              "title": "labuladong — fucking-algorithm",
+              "url": "https://github.com/labuladong/fucking-algorithm",
+              "platform": "GitHub",
+              "description": "LeetCode pattern-recognition framework. 133k stars.",
+              "difficulty": "Intermediate",
+              "free": true,
+              "stars": "133k"
+            },
+            {
+              "title": "TheAlgorithms/Python",
+              "url": "https://github.com/TheAlgorithms/Python",
+              "platform": "GitHub",
+              "description": "Reference impl of every classic algorithm + DS. 220k stars.",
+              "difficulty": "Intermediate",
+              "free": true,
+              "stars": "220k"
+            },
+            {
+              "title": "javascript-algorithms",
+              "url": "https://github.com/trekhleb/javascript-algorithms",
+              "platform": "GitHub",
+              "description": "Algos + DS in JS with Big-O. 196k stars.",
+              "difficulty": "Intermediate",
+              "free": true,
+              "stars": "196k"
+            },
+            {
+              "title": "public-apis",
+              "url": "https://github.com/public-apis/public-apis",
+              "platform": "GitHub",
+              "description": "Free public APIs for portfolio projects. 424k stars.",
+              "difficulty": "Beginner",
+              "free": true,
+              "stars": "424k"
+            },
+            {
+              "title": "awesome-interview-questions",
+              "url": "https://github.com/DopplerHQ/awesome-interview-questions",
+              "platform": "GitHub",
+              "description": "Interview-question repos across every tech. 82k stars.",
+              "difficulty": "Intermediate",
+              "free": true,
+              "stars": "82k"
+            },
+            {
+              "title": "Cracking the Coding Interview",
+              "url": "https://www.crackingthecodinginterview.com/",
+              "platform": "Book",
+              "description": "Gayle McDowell — still the standard interview reference.",
+              "difficulty": "Intermediate"
+            },
+            {
+              "title": "Pramp",
+              "url": "https://www.pramp.com/",
+              "platform": "Official",
+              "description": "Free peer-to-peer mock interviews.",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "r/cscareerquestions",
+              "url": "https://www.reddit.com/r/cscareerquestions/",
+              "platform": "Reddit",
+              "description": "The standard SWE career community.",
+              "difficulty": "Beginner",
+              "free": true
+            },
+            {
+              "title": "Alex Xu — LinkedIn",
+              "url": "https://www.linkedin.com/in/alexxubyte/",
+              "platform": "LinkedIn",
+              "description": "System design author — daily diagrams & interview patterns.",
+              "difficulty": "Intermediate"
+            },
+            {
+              "title": "ByteByteGo YouTube",
+              "url": "https://www.youtube.com/@ByteByteGo",
+              "platform": "YouTube",
+              "description": "System design in visual 5-10min episodes.",
+              "difficulty": "Intermediate",
+              "free": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "electrical",
+      "name": "Electrical Engineering",
+      "shortName": "Electrical",
+      "tagline": "Circuits, signals, power, RF, VLSI",
+      "description": "Modern EE spans power systems, signal processing, RF, VLSI, embedded systems, and increasingly ML-on-hardware. Includes top YouTube channels and GitHub frameworks used in industry.",
+      "heroImage": "https://images.unsplash.com/photo-1581092921461-eab62e97a780?auto=format&fit=crop&w=1200&q=70",
+      "accent": "from-amber-500 to-red-600",
+      "topics": [
+        {
+          "slug": "circuits",
+          "name": "Foundational Circuits",
+          "description": "Classic circuits theory and analysis.",
+          "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=70",
+          "links": [
+            {
+              "title": "MIT 6.002 Circuits & Electronics",
+              "url": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/",
+              "platform": "MIT OCW",
+              "description": "Classic circuits course.",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "MIT 6.01 Intro to EECS",
+              "url": "https://ocw.mit.edu/courses/6-01sc-introduction-to-electrical-engineering-and-computer-science-i-spring-2011/",
+              "platform": "MIT OCW",
+              "description": "Robotics, signals, circuits, programming.",
+              "difficulty": "Beginner",
+              "free": true
+            },
+            {
+              "title": "GT Linear Circuits",
+              "url": "https://www.coursera.org/learn/linear-circuits-dcanalysis",
+              "platform": "Coursera",
+              "description": "Highly rated intro — free audit.",
+              "difficulty": "Beginner",
+              "free": true
+            },
+            {
+              "title": "All About Circuits",
+              "url": "https://www.allaboutcircuits.com/textbook/",
+              "platform": "Official",
+              "description": "Free online textbook, beginner to advanced.",
+              "difficulty": "Beginner",
+              "free": true
+            },
+            {
+              "title": "The Art of Electronics",
+              "url": "https://artofelectronics.net/",
+              "platform": "Book",
+              "description": "The EE bible — Horowitz & Hill.",
+              "difficulty": "Advanced"
+            },
+            {
+              "title": "Sedra/Smith Microelectronic Circuits",
+              "url": "https://www.oup.com/ushe/subject/engineering/electricalengineering/microelectroniccircuits/",
+              "platform": "Book",
+              "description": "r/ElectricalEngineering's top undergrad textbook rec.",
+              "difficulty": "Intermediate"
+            },
+            {
+              "title": "Alexander & Sadiku — Fundamentals of Electric Circuits",
+              "url": "https://www.mheducation.com/highered/product/fundamentals-electric-circuits-alexander-sadiku/M9780078028229.html",
+              "platform": "Book",
+              "description": "Most-used undergrad circuits textbook in US programs.",
+              "difficulty": "Beginner"
+            },
+            {
+              "title": "ElectroBOOM (Mehdi Sadaghdar)",
+              "url": "https://www.youtube.com/@ElectroBOOM",
+              "platform": "YouTube",
+              "description": "Most-subscribed EE-education channel on YouTube. 8.7M subs.",
+              "difficulty": "Beginner",
+              "free": true,
+              "subs": "8.7M"
+            },
+            {
+              "title": "GreatScott!",
+              "url": "https://www.youtube.com/@greatscottlab",
+              "platform": "YouTube",
+              "description": "DIY electronics gateway channel. 2.5M subs.",
+              "difficulty": "Beginner",
+              "free": true,
+              "subs": "2.5M"
+            },
+            {
+              "title": "EEVblog",
+              "url": "https://www.youtube.com/@EEVblog",
+              "platform": "YouTube",
+              "description": "Dave Jones — practical electronics + teardowns.",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "Neso Academy",
+              "url": "https://www.youtube.com/@nesoacademy",
+              "platform": "YouTube",
+              "description": "r/EngineeringStudents India — structured electronics fundamentals. 4M+ subs.",
+              "difficulty": "Beginner",
+              "free": true,
+              "subs": "4M"
+            },
+            {
+              "title": "ALL ABOUT ELECTRONICS",
+              "url": "https://www.youtube.com/@ALLABOUTELECTRONICS",
+              "platform": "YouTube",
+              "description": "Signals, communication theory walkthroughs. 600K subs.",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "r/AskElectronics",
+              "url": "https://www.reddit.com/r/AskElectronics/",
+              "platform": "Reddit",
+              "description": "Circuits troubleshooting Q&A community.",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "awesome-electronics",
+              "url": "https://github.com/kitspace/awesome-electronics",
+              "platform": "GitHub",
+              "description": "Curated electronics tools & resources.",
+              "difficulty": "Intermediate",
+              "free": true
+            }
+          ]
+        },
+        {
+          "slug": "signals-power-rf",
+          "name": "Signals, Power & RF",
+          "description": "DSP foundations, power systems, and RF analog.",
+          "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=70",
+          "links": [
+            {
+              "title": "MIT 6.003 Signals and Systems",
+              "url": "https://ocw.mit.edu/courses/6-003-signals-and-systems-fall-2011/",
+              "platform": "MIT OCW",
+              "description": "DSP foundations.",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "Iowa State Electric Power Notes",
+              "url": "https://home.engineering.iastate.edu/~jdm/ee303/ee303.htm",
+              "platform": "Official",
+              "description": "Power systems lecture notes.",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "w2aew (YouTube)",
+              "url": "https://www.youtube.com/@w2aew",
+              "platform": "YouTube",
+              "description": "Analog electronics and RF — scope demos.",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "Alan V. Oppenheim DSP Lectures",
+              "url": "https://www.youtube.com/playlist?list=PLUl4u3cNGP61kdPAOvoQV-c6JnFDE3JoW",
+              "platform": "YouTube",
+              "description": "MIT RES.6.008 full DSP course.",
+              "difficulty": "Advanced",
+              "free": true
+            },
+            {
+              "title": "Explore RF",
+              "url": "https://www.youtube.com/@ExploreRF",
+              "platform": "YouTube",
+              "description": "Niche-but-rigorous RF tutorials. r/rfelectronics recommended.",
+              "difficulty": "Advanced",
+              "free": true
+            },
+            {
+              "title": "OMICRON Lab Tutorials",
+              "url": "https://www.youtube.com/@OMICRONLab",
+              "platform": "YouTube",
+              "description": "Power-electronics stability + S-parameters.",
+              "difficulty": "Advanced",
+              "free": true
+            },
+            {
+              "title": "DSP Guide",
+              "url": "http://www.dspguide.com/",
+              "platform": "Book",
+              "description": "Free online Scientist's & Engineer's Guide to DSP.",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "ARRL Handbook",
+              "url": "https://www.arrl.org/arrl-handbook-2024",
+              "platform": "Book",
+              "description": "Canonical RF & amateur radio reference.",
+              "difficulty": "Advanced"
+            },
+            {
+              "title": "GNU Radio",
+              "url": "https://github.com/gnuradio/gnuradio",
+              "platform": "GitHub",
+              "description": "Open-source DSP + SDR toolkit. 6k+ stars.",
+              "difficulty": "Advanced",
+              "free": true,
+              "stars": "6k"
+            },
+            {
+              "title": "r/rfelectronics",
+              "url": "https://www.reddit.com/r/rfelectronics/",
+              "platform": "Reddit",
+              "description": "RF/microwave engineering community.",
+              "difficulty": "Advanced",
+              "free": true
+            },
+            {
+              "title": "awesome-dsp",
+              "url": "https://github.com/hadware/awesome-dsp",
+              "platform": "GitHub",
+              "description": "Curated DSP libraries and learning material.",
+              "difficulty": "Intermediate",
+              "free": true
+            }
+          ]
+        },
+        {
+          "slug": "embedded-firmware",
+          "name": "Embedded / Firmware Ecosystems",
+          "description": "Production-grade vendor SDKs and RTOS stacks (expanded for 2026).",
+          "image": "https://images.unsplash.com/photo-1550009158-9ebf69173e03?auto=format&fit=crop&w=1200&q=70",
+          "links": [
+            {
+              "title": "Arduino (core)",
+              "url": "https://github.com/arduino/Arduino",
+              "platform": "GitHub",
+              "description": "The platform every beginner starts on. 14.6k stars.",
+              "difficulty": "Beginner",
+              "free": true,
+              "stars": "14.6k"
+            },
+            {
+              "title": "ESP-IDF (Espressif)",
+              "url": "https://github.com/espressif/esp-idf",
+              "platform": "GitHub",
+              "description": "Official WiFi/BT MCU framework for ESP32. 17.9k stars.",
+              "difficulty": "Intermediate",
+              "free": true,
+              "stars": "17.9k"
+            },
+            {
+              "title": "Arduino-ESP32",
+              "url": "https://github.com/espressif/arduino-esp32",
+              "platform": "GitHub",
+              "description": "Arduino core for the ESP32 family. 16.6k stars.",
+              "difficulty": "Beginner",
+              "free": true,
+              "stars": "16.6k"
+            },
+            {
+              "title": "Zephyr RTOS",
+              "url": "https://github.com/zephyrproject-rtos/zephyr",
+              "platform": "GitHub",
+              "description": "Linux-foundation RTOS for connected MCUs. 15k stars.",
+              "difficulty": "Advanced",
+              "free": true,
+              "stars": "15k"
+            },
+            {
+              "title": "MicroPython",
+              "url": "https://github.com/micropython/micropython",
+              "platform": "GitHub",
+              "description": "Python for microcontrollers. 21.6k stars.",
+              "difficulty": "Beginner",
+              "free": true,
+              "stars": "21.6k"
+            },
+            {
+              "title": "CircuitPython (Adafruit)",
+              "url": "https://github.com/adafruit/circuitpython",
+              "platform": "GitHub",
+              "description": "Adafruit's beginner-first MCU Python. 4.5k stars.",
+              "difficulty": "Beginner",
+              "free": true,
+              "stars": "4.5k"
+            },
+            {
+              "title": "QMK Firmware",
+              "url": "https://github.com/qmk/qmk_firmware",
+              "platform": "GitHub",
+              "description": "Keyboard firmware — fun gateway to embedded. 20.3k stars.",
+              "difficulty": "Intermediate",
+              "free": true,
+              "stars": "20.3k"
+            },
+            {
+              "title": "PlatformIO",
+              "url": "https://github.com/platformio/platformio-core",
+              "platform": "GitHub",
+              "description": "Multi-platform embedded build system. 9k stars.",
+              "difficulty": "Beginner",
+              "free": true,
+              "stars": "9k"
+            },
+            {
+              "title": "RIOT OS",
+              "url": "https://github.com/RIOT-OS/RIOT",
+              "platform": "GitHub",
+              "description": "IoT-focused microkernel RTOS. 5.7k stars.",
+              "difficulty": "Intermediate",
+              "free": true,
+              "stars": "5.7k"
+            },
+            {
+              "title": "Apache NuttX",
+              "url": "https://github.com/apache/nuttx",
+              "platform": "GitHub",
+              "description": "POSIX-like RTOS used in PX4. 3.8k stars.",
+              "difficulty": "Advanced",
+              "free": true,
+              "stars": "3.8k"
+            },
+            {
+              "title": "Pi Pico SDK",
+              "url": "https://github.com/raspberrypi/pico-sdk",
+              "platform": "GitHub",
+              "description": "Official RP2040 C SDK. 4.8k stars.",
+              "difficulty": "Beginner",
+              "free": true,
+              "stars": "4.8k"
+            },
+            {
+              "title": "awesome-embedded-rust",
+              "url": "https://github.com/rust-embedded/awesome-embedded-rust",
+              "platform": "GitHub",
+              "description": "Rust on MCUs — crates, HALs, tutorials. 7.8k stars.",
+              "difficulty": "Advanced",
+              "free": true,
+              "stars": "7.8k"
+            },
+            {
+              "title": "UT Austin Embedded Systems (edX)",
+              "url": "https://www.edx.org/learn/embedded-systems",
+              "platform": "edX",
+              "description": "ARM Cortex-M deep dive.",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "Learn Embedded Systems (YouTube)",
+              "url": "https://www.youtube.com/@LearnEmbeddedSystems",
+              "platform": "YouTube",
+              "description": "r/embedded's go-to STM32/Pico starter channel.",
+              "difficulty": "Beginner",
+              "free": true
+            },
+            {
+              "title": "Phil's Lab",
+              "url": "https://www.youtube.com/@PhilsLab",
+              "platform": "YouTube",
+              "description": "STM32, PCB design, DSP on embedded.",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "Fastbit Embedded Brain Academy",
+              "url": "https://www.youtube.com/@FastBitEBA",
+              "platform": "YouTube",
+              "description": "ARM Cortex / RTOS deep dives — r/embedded favorite.",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "Controllers Tech",
+              "url": "https://www.youtube.com/@ControllersTech",
+              "platform": "YouTube",
+              "description": "STM32 HAL + CubeMX tutorials.",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "DigiKey (YouTube)",
+              "url": "https://www.youtube.com/@digikey",
+              "platform": "YouTube",
+              "description": "FreeRTOS / TinyML series — r/embedded's #1 linked beginner resource.",
+              "difficulty": "Beginner",
+              "free": true
+            },
+            {
+              "title": "r/embedded",
+              "url": "https://www.reddit.com/r/embedded/",
+              "platform": "Reddit",
+              "description": "Embedded engineering community.",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "Arduino Project Hub",
+              "url": "https://projecthub.arduino.cc/",
+              "platform": "Official",
+              "description": "Free project library for makers.",
+              "difficulty": "Beginner",
+              "free": true
+            }
+          ]
+        },
+        {
+          "slug": "simulation-hdl",
+          "name": "Simulation, PCB & FPGA Tools",
+          "description": "Simulators, CAD, and HDL tooling used by professional EEs.",
+          "image": "https://images.unsplash.com/photo-1517373116369-9bdb8cdc9f62?auto=format&fit=crop&w=1200&q=70",
+          "links": [
+            {
+              "title": "Falstad Circuit Simulator",
+              "url": "https://www.falstad.com/circuit/",
+              "platform": "Tool",
+              "description": "Browser-based — instant intuition for circuits.",
+              "difficulty": "Beginner",
+              "free": true
+            },
+            {
+              "title": "LTspice",
+              "url": "https://www.analog.com/en/resources/design-tools-and-calculators/ltspice-simulator.html",
+              "platform": "Tool",
+              "description": "Industry-standard SPICE simulator.",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "KiCad",
+              "url": "https://www.kicad.org/",
+              "platform": "Tool",
+              "description": "Open-source PCB design — used in industry.",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "KiCad source mirror",
+              "url": "https://github.com/KiCad/kicad-source-mirror",
+              "platform": "GitHub",
+              "description": "Read the schematic editor internals. 2.7k stars.",
+              "difficulty": "Advanced",
+              "free": true,
+              "stars": "2.7k"
+            },
+            {
+              "title": "Tinkercad Circuits",
+              "url": "https://www.tinkercad.com/circuits",
+              "platform": "Tool",
+              "description": "Arduino + breadboard simulation for beginners.",
+              "difficulty": "Beginner",
+              "free": true
+            },
+            {
+              "title": "Yosys HQ",
+              "url": "https://github.com/YosysHQ/yosys",
+              "platform": "GitHub",
+              "description": "Open-source Verilog synthesis. 4.4k stars.",
+              "difficulty": "Advanced",
+              "free": true,
+              "stars": "4.4k"
+            },
+            {
+              "title": "Verilator",
+              "url": "https://github.com/verilator/verilator",
+              "platform": "GitHub",
+              "description": "Fast open-source Verilog simulator. 3.5k stars.",
+              "difficulty": "Advanced",
+              "free": true,
+              "stars": "3.5k"
+            },
+            {
+              "title": "Chisel HDL",
+              "url": "https://github.com/chipsalliance/chisel",
+              "platform": "GitHub",
+              "description": "Scala-based HDL from Berkeley. 4.6k stars.",
+              "difficulty": "Advanced",
+              "free": true,
+              "stars": "4.6k"
+            },
+            {
+              "title": "Rocket Chip",
+              "url": "https://github.com/chipsalliance/rocket-chip",
+              "platform": "GitHub",
+              "description": "RISC-V CPU generator — canonical reference. 3.7k stars.",
+              "difficulty": "Advanced",
+              "free": true,
+              "stars": "3.7k"
+            },
+            {
+              "title": "OpenTitan",
+              "url": "https://github.com/lowRISC/opentitan",
+              "platform": "GitHub",
+              "description": "Open-source silicon root of trust. 3.3k stars.",
+              "difficulty": "Advanced",
+              "free": true,
+              "stars": "3.3k"
+            },
+            {
+              "title": "Nandland (YouTube)",
+              "url": "https://www.youtube.com/@Nandland",
+              "platform": "YouTube",
+              "description": "r/FPGA's top Verilog + gate-level-thinking channel.",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "Ben Eater",
+              "url": "https://www.youtube.com/@BenEater",
+              "platform": "YouTube",
+              "description": "CPUs on breadboards, networking from scratch.",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "HDLBits",
+              "url": "https://hdlbits.01xz.net/wiki/Main_Page",
+              "platform": "Official",
+              "description": "Verilog practice problems with online simulation.",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "r/FPGA",
+              "url": "https://www.reddit.com/r/FPGA/",
+              "platform": "Reddit",
+              "description": "FPGA community — boards, projects, job chat.",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "r/PrintedCircuitBoard",
+              "url": "https://www.reddit.com/r/PrintedCircuitBoard/",
+              "platform": "Reddit",
+              "description": "PCB design reviews and critique.",
+              "difficulty": "Intermediate",
+              "free": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "computer",
+      "name": "Computer Engineering",
+      "shortName": "Computer",
+      "tagline": "Architecture, OS, compilers, systems",
+      "description": "The hardware/software interface: computer architecture, operating systems, digital design, compilers, and systems programming. Includes the most-starred CS/systems repositories on GitHub.",
+      "heroImage": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=70",
+      "accent": "from-emerald-500 to-teal-600",
+      "topics": [
+        {
+          "slug": "architecture-os",
+          "name": "Architecture & Operating Systems",
+          "description": "From NAND gates to operating systems.",
+          "image": "https://images.unsplash.com/photo-1517430816045-df4b7de11d1d?auto=format&fit=crop&w=1200&q=70",
+          "links": [
+            {
+              "title": "Nand2Tetris",
+              "url": "https://www.nand2tetris.org/",
+              "platform": "Official",
+              "description": "Build a computer from NAND gates to OS running Tetris.",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "CMU 15-213 CS:APP",
+              "url": "https://www.cs.cmu.edu/~213/",
+              "platform": "Official",
+              "description": "Hardest and best systems course online.",
+              "difficulty": "Advanced",
+              "free": true
+            },
+            {
+              "title": "MIT 6.004 Computation Structures",
+              "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/",
+              "platform": "MIT OCW",
+              "description": "Digital design through CPU architecture.",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "OSTEP",
+              "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/",
+              "platform": "Book",
+              "description": "Operating Systems: Three Easy Pieces — free, clear, rigorous.",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "CS:APP Book",
+              "url": "http://csapp.cs.cmu.edu/",
+              "platform": "Book",
+              "description": "Computer Systems: A Programmer's Perspective.",
+              "difficulty": "Advanced"
+            },
+            {
+              "title": "xv6-riscv (MIT)",
+              "url": "https://github.com/mit-pdos/xv6-riscv",
+              "platform": "GitHub",
+              "description": "MIT's teaching OS on RISC-V. 9.5k stars.",
+              "difficulty": "Advanced",
+              "free": true,
+              "stars": "9.5k"
+            },
+            {
+              "title": "Crafting Interpreters",
+              "url": "https://github.com/munificent/craftinginterpreters",
+              "platform": "GitHub",
+              "description": "Build tree-walking + bytecode VMs from scratch. 10.7k stars.",
+              "difficulty": "Advanced",
+              "free": true,
+              "stars": "10.7k"
+            },
+            {
+              "title": "Onur Mutlu Lectures (ETH)",
+              "url": "https://www.youtube.com/@OnurMutluLectures",
+              "platform": "YouTube",
+              "description": "Full semester Digital Design & Computer Architecture.",
+              "difficulty": "Advanced",
+              "free": true
+            },
+            {
+              "title": "Core Dumped",
+              "url": "https://www.youtube.com/@CoreDumpped",
+              "platform": "YouTube",
+              "description": "Visual OS theory + architecture — r/learnprogramming 2025 hit.",
+              "difficulty": "Beginner",
+              "free": true
+            },
+            {
+              "title": "Jacob Sorber",
+              "url": "https://www.youtube.com/@JacobSorber",
+              "platform": "YouTube",
+              "description": "Clemson prof — C systems programming + OS internals.",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "Low Level Learning",
+              "url": "https://www.youtube.com/@LowLevelTV",
+              "platform": "YouTube",
+              "description": "Security-flavored systems breakdowns. 750K subs.",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "The Cherno",
+              "url": "https://www.youtube.com/@TheCherno",
+              "platform": "YouTube",
+              "description": "Ex-EA engine dev — Reddit's most-cited C++ teacher. 650K subs.",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "C++ Weekly (Jason Turner)",
+              "url": "https://www.youtube.com/@cppweekly",
+              "platform": "YouTube",
+              "description": "ISO C++ committee member — short weekly deep dives.",
+              "difficulty": "Advanced",
+              "free": true
+            },
+            {
+              "title": "r/osdev",
+              "url": "https://www.reddit.com/r/osdev/",
+              "platform": "Reddit",
+              "description": "Operating-system development community.",
+              "difficulty": "Advanced",
+              "free": true
+            },
+            {
+              "title": "awesome-cpp",
+              "url": "https://github.com/fffaraz/awesome-cpp",
+              "platform": "GitHub",
+              "description": "Canonical curated C++ libraries. 70.8k stars.",
+              "difficulty": "Intermediate",
+              "free": true,
+              "stars": "70.8k"
+            },
+            {
+              "title": "Rustlings",
+              "url": "https://github.com/rust-lang/rustlings",
+              "platform": "GitHub",
+              "description": "Small interactive Rust exercises. 62.5k stars.",
+              "difficulty": "Beginner",
+              "free": true,
+              "stars": "62.5k"
+            },
+            {
+              "title": "awesome-rust",
+              "url": "https://github.com/rust-unofficial/awesome-rust",
+              "platform": "GitHub",
+              "description": "Rust code + resources. 56.8k stars.",
+              "difficulty": "Intermediate",
+              "free": true,
+              "stars": "56.8k"
+            },
+            {
+              "title": "Comprehensive Rust (Google)",
+              "url": "https://github.com/google/comprehensive-rust",
+              "platform": "GitHub",
+              "description": "Google's 4-day Rust course. 32.9k stars.",
+              "difficulty": "Intermediate",
+              "free": true,
+              "stars": "32.9k"
+            }
+          ]
+        },
+        {
+          "slug": "distributed-devops",
+          "name": "Distributed Systems & DevOps",
+          "description": "The systems students need to know once they're working at scale.",
+          "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=70",
+          "links": [
+            {
+              "title": "awesome-distributed-systems",
+              "url": "https://github.com/theanalyst/awesome-distributed-systems",
+              "platform": "GitHub",
+              "description": "Key papers, books, talks. 11.8k stars.",
+              "difficulty": "Advanced",
+              "free": true,
+              "stars": "11.8k"
+            },
+            {
+              "title": "DevOps Exercises",
+              "url": "https://github.com/bregman-arie/devops-exercises",
+              "platform": "GitHub",
+              "description": "Thousands of DevOps/SRE interview Qs. 82.1k stars.",
+              "difficulty": "Intermediate",
+              "free": true,
+              "stars": "82.1k"
+            },
+            {
+              "title": "DevOps Roadmap",
+              "url": "https://github.com/milanm/DevOps-Roadmap",
+              "platform": "GitHub",
+              "description": "Year-by-year DevOps learning path. 19.2k stars.",
+              "difficulty": "Intermediate",
+              "free": true,
+              "stars": "19.2k"
+            },
+            {
+              "title": "awesome-sre",
+              "url": "https://github.com/dastergon/awesome-sre",
+              "platform": "GitHub",
+              "description": "SRE resources — books, talks, post-mortems. 13.1k stars.",
+              "difficulty": "Advanced",
+              "free": true,
+              "stars": "13.1k"
+            },
+            {
+              "title": "DataTalks — DE Zoomcamp",
+              "url": "https://github.com/DataTalksClub/data-engineering-zoomcamp",
+              "platform": "GitHub",
+              "description": "Free 9-week data engineering bootcamp. 40.1k stars.",
+              "difficulty": "Intermediate",
+              "free": true,
+              "stars": "40.1k"
+            },
+            {
+              "title": "LinkedIn — Full-Stack Developer Path",
+              "url": "https://www.linkedin.com/learning/paths/become-a-full-stack-web-developer",
+              "platform": "LinkedIn",
+              "description": "33hr / 12 courses — React, Node, SQL.",
+              "difficulty": "Beginner"
+            },
+            {
+              "title": "LinkedIn — Cloud Development",
+              "url": "https://www.linkedin.com/learning/paths/getting-started-with-cloud-development",
+              "platform": "LinkedIn",
+              "description": "AWS vs. Azure vs. GCP path, 7hr.",
+              "difficulty": "Beginner"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ai-ml",
+      "name": "Artificial Intelligence & ML",
+      "shortName": "AI / ML",
+      "tagline": "Deep learning, LLMs, generative AI",
+      "description": "The fastest-moving field in engineering. Curated across Reddit's 'Super Harsh Guide to ML' and the most-starred ML repos on GitHub.",
+      "heroImage": "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1200&q=70",
+      "accent": "from-fuchsia-500 to-purple-700",
+      "topics": [
+        {
+          "slug": "start-here",
+          "name": "Start Here — Core Courses",
+          "description": "The canonical ML learning path.",
+          "image": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1200&q=70",
+          "links": [
+            {
+              "title": "Andrew Ng — ML Specialization",
+              "url": "https://www.coursera.org/specializations/machine-learning-introduction",
+              "platform": "Coursera",
+              "description": "The definitive starting point — free audit.",
+              "difficulty": "Beginner",
+              "free": true
+            },
+            {
+              "title": "fast.ai Practical Deep Learning",
+              "url": "https://course.fast.ai/",
+              "platform": "Official",
+              "description": "Top-down — build working models first.",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "Stanford CS229",
+              "url": "https://cs229.stanford.edu/",
+              "platform": "Stanford",
+              "description": "The rigorous version of Andrew Ng's course.",
+              "difficulty": "Advanced",
+              "free": true
+            },
+            {
+              "title": "Stanford CS231n",
+              "url": "http://cs231n.stanford.edu/",
+              "platform": "Stanford",
+              "description": "Gold standard for computer vision.",
+              "difficulty": "Advanced",
+              "free": true
+            },
+            {
+              "title": "Stanford CS224n",
+              "url": "https://web.stanford.edu/class/cs224n/",
+              "platform": "Stanford",
+              "description": "NLP and LLMs.",
+              "difficulty": "Advanced",
+              "free": true
+            },
+            {
+              "title": "Deep Learning Book",
+              "url": "https://www.deeplearningbook.org/",
+              "platform": "Book",
+              "description": "Goodfellow, Bengio, Courville — free online.",
+              "difficulty": "Advanced",
+              "free": true
+            },
+            {
+              "title": "MS ML-For-Beginners",
+              "url": "https://github.com/microsoft/ML-For-Beginners",
+              "platform": "GitHub",
+              "description": "Microsoft's 12-week classic-ML curriculum. 85.3k stars.",
+              "difficulty": "Beginner",
+              "free": true,
+              "stars": "85.3k"
+            },
+            {
+              "title": "MS AI-For-Beginners",
+              "url": "https://github.com/microsoft/AI-For-Beginners",
+              "platform": "GitHub",
+              "description": "12-week AI curriculum — symbolic, NN, CV, NLP. 46.6k stars.",
+              "difficulty": "Beginner",
+              "free": true,
+              "stars": "46.6k"
+            },
+            {
+              "title": "100 Days of ML Code",
+              "url": "https://github.com/Avik-Jain/100-Days-Of-ML-Code",
+              "platform": "GitHub",
+              "description": "Day-by-day ML learning plan. 50.6k stars.",
+              "difficulty": "Beginner",
+              "free": true,
+              "stars": "50.6k"
+            },
+            {
+              "title": "Dive into Deep Learning (d2l)",
+              "url": "https://github.com/d2l-ai/d2l-en",
+              "platform": "GitHub",
+              "description": "Interactive DL textbook with PyTorch notebooks. 28.7k stars.",
+              "difficulty": "Intermediate",
+              "free": true,
+              "stars": "28.7k"
+            },
+            {
+              "title": "fastbook",
+              "url": "https://github.com/fastai/fastbook",
+              "platform": "GitHub",
+              "description": "DL for Coders — official fastai notebooks. 24.9k stars.",
+              "difficulty": "Beginner",
+              "free": true,
+              "stars": "24.9k"
+            },
+            {
+              "title": "Hands-On ML 3e notebooks",
+              "url": "https://github.com/ageron/handson-ml3",
+              "platform": "GitHub",
+              "description": "Best-selling applied ML book notebooks. 13k stars.",
+              "difficulty": "Intermediate",
+              "free": true,
+              "stars": "13k"
+            },
+            {
+              "title": "PyTorch Deep Learning (Daniel Bourke)",
+              "url": "https://github.com/mrdbourke/pytorch-deep-learning",
+              "platform": "GitHub",
+              "description": "Zero to Mastery in modern PyTorch. 17.7k stars.",
+              "difficulty": "Beginner",
+              "free": true,
+              "stars": "17.7k"
+            },
+            {
+              "title": "awesome-deep-learning",
+              "url": "https://github.com/ChristosChristofidis/awesome-deep-learning",
+              "platform": "GitHub",
+              "description": "Courses, papers, books, tutorials. 27.9k stars.",
+              "difficulty": "Intermediate",
+              "free": true,
+              "stars": "27.9k"
+            },
+            {
+              "title": "StatQuest (Josh Starmer)",
+              "url": "https://www.youtube.com/@statquest",
+              "platform": "YouTube",
+              "description": "'BAM!' explanations — r/learnmachinelearning canon. 1.3M subs.",
+              "difficulty": "Beginner",
+              "free": true,
+              "subs": "1.3M"
+            },
+            {
+              "title": "DeepLearningAI (Andrew Ng)",
+              "url": "https://www.youtube.com/@Deeplearningai",
+              "platform": "YouTube",
+              "description": "Companion to the Coursera DL specialization. 800K subs.",
+              "difficulty": "Beginner",
+              "free": true
+            },
+            {
+              "title": "Sentdex",
+              "url": "https://www.youtube.com/@sentdex",
+              "platform": "YouTube",
+              "description": "Python-first applied ML — r/learnpython standard. 1.3M subs.",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "Serrano.Academy",
+              "url": "https://www.youtube.com/@SerranoAcademy",
+              "platform": "YouTube",
+              "description": "Geometric intuition for ML math — 170K subs.",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "Mutual Information",
+              "url": "https://www.youtube.com/@Mutual_Information",
+              "platform": "YouTube",
+              "description": "Probability + info theory visuals — r/statistics canon.",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "r/MachineLearning",
+              "url": "https://www.reddit.com/r/MachineLearning/",
+              "platform": "Reddit",
+              "description": "Large ML research community.",
+              "difficulty": "Advanced",
+              "free": true
+            },
+            {
+              "title": "r/learnmachinelearning",
+              "url": "https://www.reddit.com/r/learnmachinelearning/",
+              "platform": "Reddit",
+              "description": "Active beginner-friendly ML community.",
+              "difficulty": "Beginner",
+              "free": true
+            }
+          ]
+        },
+        {
+          "slug": "llms-genai",
+          "name": "LLMs & Generative AI",
+          "description": "The frontier of applied AI.",
+          "image": "https://images.unsplash.com/photo-1684369176170-8aa0cbe7b2d8?auto=format&fit=crop&w=1200&q=70",
+          "links": [
+            {
+              "title": "Karpathy — Zero to Hero",
+              "url": "https://www.youtube.com/playlist?list=PLAqhIrjkxbuWI23v9cThsA9GvCAUhRvKZ",
+              "platform": "YouTube",
+              "description": "Build GPT from scratch — possibly the best free AI content.",
+              "difficulty": "Advanced",
+              "free": true
+            },
+            {
+              "title": "nn-zero-to-hero (code)",
+              "url": "https://github.com/karpathy/nn-zero-to-hero",
+              "platform": "GitHub",
+              "description": "Karpathy's video-driven DL course. 21.5k stars.",
+              "difficulty": "Intermediate",
+              "free": true,
+              "stars": "21.5k"
+            },
+            {
+              "title": "nanoGPT",
+              "url": "https://github.com/karpathy/nanoGPT",
+              "platform": "GitHub",
+              "description": "Simplest GPT training repo. 56.9k stars.",
+              "difficulty": "Intermediate",
+              "free": true,
+              "stars": "56.9k"
+            },
+            {
+              "title": "nanochat",
+              "url": "https://github.com/karpathy/nanochat",
+              "platform": "GitHub",
+              "description": "Minimal full-stack ChatGPT clone. 52.2k stars.",
+              "difficulty": "Advanced",
+              "free": true,
+              "stars": "52.2k"
+            },
+            {
+              "title": "LLMs-from-scratch (Raschka)",
+              "url": "https://github.com/rasbt/LLMs-from-scratch",
+              "platform": "GitHub",
+              "description": "Build a GPT line-by-line. 91.1k stars.",
+              "difficulty": "Intermediate",
+              "free": true,
+              "stars": "91.1k"
+            },
+            {
+              "title": "Hugging Face Transformers",
+              "url": "https://github.com/huggingface/transformers",
+              "platform": "GitHub",
+              "description": "The de-facto transformer library. 160k stars.",
+              "difficulty": "Intermediate",
+              "free": true,
+              "stars": "160k"
+            },
+            {
+              "title": "Hugging Face Course",
+              "url": "https://huggingface.co/learn",
+              "platform": "Official",
+              "description": "Transformers, diffusion, agents.",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "MS generative-ai-for-beginners",
+              "url": "https://github.com/microsoft/generative-ai-for-beginners",
+              "platform": "GitHub",
+              "description": "21-lesson GenAI course. 110k stars.",
+              "difficulty": "Beginner",
+              "free": true,
+              "stars": "110k"
+            },
+            {
+              "title": "awesome-llm-apps",
+              "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+              "platform": "GitHub",
+              "description": "Curated LLM app examples — RAG, agents. 106k stars.",
+              "difficulty": "Intermediate",
+              "free": true,
+              "stars": "106k"
+            },
+            {
+              "title": "mlabonne/llm-course",
+              "url": "https://github.com/mlabonne/llm-course",
+              "platform": "GitHub",
+              "description": "LLM roadmap with Colab notebooks. 78.4k stars.",
+              "difficulty": "Intermediate",
+              "free": true,
+              "stars": "78.4k"
+            },
+            {
+              "title": "Prompt Engineering Guide",
+              "url": "https://github.com/dair-ai/Prompt-Engineering-Guide",
+              "platform": "GitHub",
+              "description": "Comprehensive prompt engineering guide. 73.5k stars.",
+              "difficulty": "Intermediate",
+              "free": true,
+              "stars": "73.5k"
+            },
+            {
+              "title": "DeepLearning.AI Short Courses",
+              "url": "https://www.deeplearning.ai/short-courses/",
+              "platform": "Official",
+              "description": "Prompt eng, RAG, agents, fine-tuning — 1-2h each.",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "Anthropic Claude Docs",
+              "url": "https://docs.claude.com/",
+              "platform": "Official",
+              "description": "Prompt engineering, tool use, agents.",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "OpenAI Cookbook",
+              "url": "https://cookbook.openai.com/",
+              "platform": "GitHub",
+              "description": "Practical API examples.",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "Two Minute Papers",
+              "url": "https://www.youtube.com/@TwoMinutePapers",
+              "platform": "YouTube",
+              "description": "Oldest ML paper-summary channel. 1.6M subs.",
+              "difficulty": "Beginner",
+              "free": true
+            },
+            {
+              "title": "Yannic Kilcher",
+              "url": "https://www.youtube.com/@YannicKilcher",
+              "platform": "YouTube",
+              "description": "r/MachineLearning's paper walkthrough channel.",
+              "difficulty": "Advanced",
+              "free": true
+            },
+            {
+              "title": "AI Explained",
+              "url": "https://www.youtube.com/@aiexplained-official",
+              "platform": "YouTube",
+              "description": "LLM capability tracking + frontier analysis.",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "Neel Nanda",
+              "url": "https://www.youtube.com/@neelnanda2469",
+              "platform": "YouTube",
+              "description": "DeepMind interpretability lead — mechanistic interp.",
+              "difficulty": "Advanced",
+              "free": true
+            },
+            {
+              "title": "Umar Jamil — LinkedIn",
+              "url": "https://www.linkedin.com/in/ujamil/",
+              "platform": "LinkedIn",
+              "description": "Transformer internals, LLM math — Mistral AI engineer.",
+              "difficulty": "Advanced"
+            },
+            {
+              "title": "Aleksa Gordic — LinkedIn",
+              "url": "https://www.linkedin.com/in/aleksagordic/",
+              "platform": "LinkedIn",
+              "description": "Ex-DeepMind — LLM pretraining, JAX/Flax tutorials.",
+              "difficulty": "Advanced"
+            },
+            {
+              "title": "r/LocalLLaMA",
+              "url": "https://www.reddit.com/r/LocalLLaMA/",
+              "platform": "Reddit",
+              "description": "Largest community for running LLMs locally.",
+              "difficulty": "Intermediate",
+              "free": true
+            }
+          ]
+        },
+        {
+          "slug": "practice-frontier",
+          "name": "Practice, MLOps & Frontier",
+          "description": "Where to build, train, benchmark, and ship.",
+          "image": "https://images.unsplash.com/photo-1488590528505-98d2b5aba04b?auto=format&fit=crop&w=1200&q=70",
+          "links": [
+            {
+              "title": "Kaggle",
+              "url": "https://www.kaggle.com/",
+              "platform": "Official",
+              "description": "Competitions, datasets, free GPU notebooks.",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "Google Colab",
+              "url": "https://colab.research.google.com/",
+              "platform": "Tool",
+              "description": "Free GPU/TPU notebooks.",
+              "difficulty": "Beginner",
+              "free": true
+            },
+            {
+              "title": "Papers With Code",
+              "url": "https://paperswithcode.com/",
+              "platform": "Official",
+              "description": "SOTA papers with runnable implementations.",
+              "difficulty": "Advanced",
+              "free": true
+            },
+            {
+              "title": "Hugging Face Hub",
+              "url": "https://huggingface.co/models",
+              "platform": "Official",
+              "description": "Pretrained models, datasets, spaces.",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "Weights & Biases",
+              "url": "https://wandb.ai/",
+              "platform": "Tool",
+              "description": "Experiment tracking — free for academics.",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "applied-ml",
+              "url": "https://github.com/eugeneyan/applied-ml",
+              "platform": "GitHub",
+              "description": "Real-world ML engineering papers. 28.8k stars.",
+              "difficulty": "Intermediate",
+              "free": true,
+              "stars": "28.8k"
+            },
+            {
+              "title": "awesome-mlops",
+              "url": "https://github.com/visenger/awesome-mlops",
+              "platform": "GitHub",
+              "description": "MLOps lifecycle + tooling. 13.9k stars.",
+              "difficulty": "Advanced",
+              "free": true,
+              "stars": "13.9k"
+            },
+            {
+              "title": "awesome-production-ml",
+              "url": "https://github.com/EthicalML/awesome-production-machine-learning",
+              "platform": "GitHub",
+              "description": "Serving, monitoring, explainability. 20.4k stars.",
+              "difficulty": "Advanced",
+              "free": true,
+              "stars": "20.4k"
+            },
+            {
+              "title": "DL Papers Reading Roadmap",
+              "url": "https://github.com/floodsung/Deep-Learning-Papers-Reading-Roadmap",
+              "platform": "GitHub",
+              "description": "Staged DL paper reading list. 39.5k stars.",
+              "difficulty": "Advanced",
+              "free": true,
+              "stars": "39.5k"
+            },
+            {
+              "title": "awesome-nlp",
+              "url": "https://github.com/keon/awesome-nlp",
+              "platform": "GitHub",
+              "description": "NLP tutorials + libraries. 18.4k stars.",
+              "difficulty": "Intermediate",
+              "free": true,
+              "stars": "18.4k"
+            },
+            {
+              "title": "awesome-computer-vision",
+              "url": "https://github.com/jbhuang0604/awesome-computer-vision",
+              "platform": "GitHub",
+              "description": "CV reference list. 23.2k stars.",
+              "difficulty": "Intermediate",
+              "free": true,
+              "stars": "23.2k"
+            },
+            {
+              "title": "Awesome-pytorch-list",
+              "url": "https://github.com/bharathgs/Awesome-pytorch-list",
+              "platform": "GitHub",
+              "description": "PyTorch projects + tutorials. 16.5k stars.",
+              "difficulty": "Intermediate",
+              "free": true,
+              "stars": "16.5k"
+            },
+            {
+              "title": "Full Stack Deep Learning",
+              "url": "https://fullstackdeeplearning.com/",
+              "platform": "Official",
+              "description": "Free course on productionizing ML.",
+              "difficulty": "Advanced",
+              "free": true
+            },
+            {
+              "title": "LinkedIn — ML Engineer Path",
+              "url": "https://www.linkedin.com/learning/paths/fundamentals-to-become-a-machine-learning-engineer",
+              "platform": "LinkedIn",
+              "description": "7 courses / 10hr — AI/ML basics → NN training.",
+              "difficulty": "Intermediate"
+            },
+            {
+              "title": "LinkedIn — Become an AI Engineer",
+              "url": "https://www.linkedin.com/learning/paths/become-an-ai-engineer",
+              "platform": "LinkedIn",
+              "description": "30hr path — LLMs, RAG, fine-tuning, deployment.",
+              "difficulty": "Intermediate"
+            },
+            {
+              "title": "Andrew Ng — LinkedIn",
+              "url": "https://www.linkedin.com/in/andrewyng/",
+              "platform": "LinkedIn",
+              "description": "Founder of DeepLearning.AI — 1.5M+ followers.",
+              "difficulty": "Intermediate"
+            },
+            {
+              "title": "Cassie Kozyrkov — LinkedIn",
+              "url": "https://www.linkedin.com/in/kozyrkov/",
+              "platform": "LinkedIn",
+              "description": "Ex-Google Chief Decision Scientist — stats for practitioners.",
+              "difficulty": "Intermediate"
+            },
+            {
+              "title": "Damien Benveniste — LinkedIn",
+              "url": "https://www.linkedin.com/in/damienbenveniste/",
+              "platform": "LinkedIn",
+              "description": "AiEdge newsletter — production ML systems.",
+              "difficulty": "Advanced"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "robotics",
+      "name": "Robotics",
+      "shortName": "Robotics",
+      "tagline": "Kinematics, ROS, simulation, autonomy",
+      "description": "Robotics is an integration discipline — you'll use everything from EE, CS, ME, and AI. Pick one platform; don't spread thin.",
+      "heroImage": "https://images.unsplash.com/photo-1535378917042-10a22c95931a?auto=format&fit=crop&w=1200&q=70",
+      "accent": "from-orange-500 to-pink-600",
+      "topics": [
+        {
+          "slug": "foundations",
+          "name": "Foundational Courses",
+          "description": "The core robotics curriculum.",
+          "image": "https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&w=1200&q=70",
+          "links": [
+            {
+              "title": "Modern Robotics (Northwestern)",
+              "url": "https://hades.mech.northwestern.edu/index.php/Modern_Robotics",
+              "platform": "Official",
+              "description": "Textbook + videos + Coursera — the standard curriculum.",
+              "difficulty": "Advanced",
+              "free": true
+            },
+            {
+              "title": "Modern Robotics Coursera",
+              "url": "https://www.coursera.org/specializations/modernrobotics",
+              "platform": "Coursera",
+              "description": "Kevin Lynch's specialization — r/robotics FAQ top rec.",
+              "difficulty": "Advanced",
+              "free": true
+            },
+            {
+              "title": "Stanford CS223A",
+              "url": "https://cs.stanford.edu/groups/manips/teaching/cs223a/",
+              "platform": "Stanford",
+              "description": "Khatib's foundational robotics course.",
+              "difficulty": "Advanced",
+              "free": true
+            },
+            {
+              "title": "UPenn Robotics Specialization",
+              "url": "https://www.coursera.org/specializations/robotics",
+              "platform": "Coursera",
+              "description": "Flight, perception, estimation, learning.",
+              "difficulty": "Advanced",
+              "free": true
+            },
+            {
+              "title": "Robot Academy (QUT)",
+              "url": "https://robotacademy.net.au/",
+              "platform": "Official",
+              "description": "Peter Corke — kinematics, dynamics, vision.",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "PythonRobotics",
+              "url": "https://github.com/AtsushiSakai/PythonRobotics",
+              "platform": "GitHub",
+              "description": "Python sample code for robotics algorithms. 29.2k stars.",
+              "difficulty": "Intermediate",
+              "free": true,
+              "stars": "29.2k"
+            },
+            {
+              "title": "mithi/robotics-coursework",
+              "url": "https://github.com/mithi/robotics-coursework",
+              "platform": "GitHub",
+              "description": "Curated robotics coursework index. 4.4k stars.",
+              "difficulty": "Beginner",
+              "free": true,
+              "stars": "4.4k"
+            },
+            {
+              "title": "Brian Douglas — Control Lectures",
+              "url": "https://www.youtube.com/@ControlLectures",
+              "platform": "YouTube",
+              "description": "The universal answer for PID/Bode/root locus.",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "Steve Brunton (Eigensteve)",
+              "url": "https://www.youtube.com/@Eigensteve",
+              "platform": "YouTube",
+              "description": "UW prof — modern control, SVD, SINDy.",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "Peter Corke",
+              "url": "https://www.youtube.com/@PeterCorke",
+              "platform": "YouTube",
+              "description": "Manipulator kinematics + DH params.",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "Articulated Robotics",
+              "url": "https://www.youtube.com/@ArticulatedRobotics",
+              "platform": "YouTube",
+              "description": "Build a mobile robot with ROS 2.",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "Probabilistic Robotics",
+              "url": "http://www.probabilistic-robotics.org/",
+              "platform": "Book",
+              "description": "Thrun, Burgard, Fox — the SLAM classic.",
+              "difficulty": "Advanced"
+            },
+            {
+              "title": "r/robotics",
+              "url": "https://www.reddit.com/r/robotics/",
+              "platform": "Reddit",
+              "description": "General robotics community.",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "awesome-robotics",
+              "url": "https://github.com/kiloreux/awesome-robotics",
+              "platform": "GitHub",
+              "description": "Curated robotics libraries + datasets.",
+              "difficulty": "Intermediate",
+              "free": true
+            }
+          ]
+        },
+        {
+          "slug": "ros-sim",
+          "name": "ROS, Simulation & Control",
+          "description": "The software stack robots actually run.",
+          "image": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=1200&q=70",
+          "links": [
+            {
+              "title": "The Construct",
+              "url": "https://www.theconstructsim.com/",
+              "platform": "Official",
+              "description": "Browser-based ROS labs — r/ROS's top link.",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "Gazebo Simulator",
+              "url": "https://gazebosim.org/",
+              "platform": "Tool",
+              "description": "Industry-standard robotics simulator.",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "NVIDIA Isaac Sim",
+              "url": "https://developer.nvidia.com/isaac/sim",
+              "platform": "Tool",
+              "description": "Photorealistic robot sim with physics.",
+              "difficulty": "Advanced",
+              "free": true
+            },
+            {
+              "title": "Isaac Lab",
+              "url": "https://github.com/isaac-sim/IsaacLab",
+              "platform": "GitHub",
+              "description": "NVIDIA's unified robot learning framework. 7k stars.",
+              "difficulty": "Advanced",
+              "free": true,
+              "stars": "7k"
+            },
+            {
+              "title": "ROS2 Tutorials",
+              "url": "https://docs.ros.org/en/rolling/Tutorials.html",
+              "platform": "Official",
+              "description": "Start here after basic Python/C++.",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "ROS 2 (ros2/ros2)",
+              "url": "https://github.com/ros2/ros2",
+              "platform": "GitHub",
+              "description": "Official ROS 2 meta-repo. 5.4k stars.",
+              "difficulty": "Intermediate",
+              "free": true,
+              "stars": "5.4k"
+            },
+            {
+              "title": "Navigation2 (Nav2)",
+              "url": "https://github.com/ros-navigation/navigation2",
+              "platform": "GitHub",
+              "description": "ROS2 navigation framework. 4.2k stars.",
+              "difficulty": "Advanced",
+              "free": true,
+              "stars": "4.2k"
+            },
+            {
+              "title": "MoveIt",
+              "url": "https://moveit.ai/",
+              "platform": "Official",
+              "description": "ROS motion planning framework.",
+              "difficulty": "Advanced",
+              "free": true
+            },
+            {
+              "title": "CARLA",
+              "url": "https://github.com/carla-simulator/carla",
+              "platform": "GitHub",
+              "description": "Autonomous driving simulator. 13.9k stars.",
+              "difficulty": "Advanced",
+              "free": true,
+              "stars": "13.9k"
+            },
+            {
+              "title": "AirSim (Microsoft)",
+              "url": "https://github.com/microsoft/AirSim",
+              "platform": "GitHub",
+              "description": "Drone + car sim built on Unreal. 18.1k stars.",
+              "difficulty": "Intermediate",
+              "free": true,
+              "stars": "18.1k"
+            },
+            {
+              "title": "MuJoCo",
+              "url": "https://github.com/google-deepmind/mujoco",
+              "platform": "GitHub",
+              "description": "DeepMind physics engine. 12.9k stars.",
+              "difficulty": "Intermediate",
+              "free": true,
+              "stars": "12.9k"
+            },
+            {
+              "title": "Bullet Physics",
+              "url": "https://github.com/bulletphysics/bullet3",
+              "platform": "GitHub",
+              "description": "Real-time collision detection + dynamics. 14.4k stars.",
+              "difficulty": "Advanced",
+              "free": true,
+              "stars": "14.4k"
+            },
+            {
+              "title": "Gymnasium",
+              "url": "https://github.com/Farama-Foundation/Gymnasium",
+              "platform": "GitHub",
+              "description": "OpenAI Gym successor for RL. 11.7k stars.",
+              "difficulty": "Intermediate",
+              "free": true,
+              "stars": "11.7k"
+            },
+            {
+              "title": "ML-Agents (Unity)",
+              "url": "https://github.com/Unity-Technologies/ml-agents",
+              "platform": "GitHub",
+              "description": "Train agents in Unity environments. 19.3k stars.",
+              "difficulty": "Intermediate",
+              "free": true,
+              "stars": "19.3k"
+            },
+            {
+              "title": "ORB-SLAM3",
+              "url": "https://github.com/UZ-SLAMLab/ORB_SLAM3",
+              "platform": "GitHub",
+              "description": "Visual-inertial SLAM reference. 8.5k stars.",
+              "difficulty": "Advanced",
+              "free": true,
+              "stars": "8.5k"
+            },
+            {
+              "title": "Cartographer",
+              "url": "https://github.com/cartographer-project/cartographer",
+              "platform": "GitHub",
+              "description": "Real-time SLAM from Google. 7.8k stars.",
+              "difficulty": "Advanced",
+              "free": true,
+              "stars": "7.8k"
+            },
+            {
+              "title": "LIO-SAM",
+              "url": "https://github.com/TixiaoShan/LIO-SAM",
+              "platform": "GitHub",
+              "description": "Tightly-coupled LiDAR-inertial odometry. 4.7k stars.",
+              "difficulty": "Advanced",
+              "free": true,
+              "stars": "4.7k"
+            },
+            {
+              "title": "Kalibr",
+              "url": "https://github.com/ethz-asl/kalibr",
+              "platform": "GitHub",
+              "description": "ETH multi-sensor calibration toolkit. 5.4k stars.",
+              "difficulty": "Advanced",
+              "free": true,
+              "stars": "5.4k"
+            },
+            {
+              "title": "PlotJuggler",
+              "url": "https://github.com/facontidavide/PlotJuggler",
+              "platform": "GitHub",
+              "description": "Time-series data viz for ROS. 5.8k stars.",
+              "difficulty": "Beginner",
+              "free": true,
+              "stars": "5.8k"
+            },
+            {
+              "title": "Robotics Back-End",
+              "url": "https://www.youtube.com/@RoboticsBackEnd",
+              "platform": "YouTube",
+              "description": "Step-by-step ROS2 from zero.",
+              "difficulty": "Beginner",
+              "free": true
+            },
+            {
+              "title": "Automatic Addison",
+              "url": "https://www.youtube.com/@AutomaticAddison",
+              "platform": "YouTube",
+              "description": "End-to-end ROS2 + Nav2 projects.",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "MATLAB",
+              "url": "https://www.youtube.com/@MATLAB",
+              "platform": "YouTube",
+              "description": "Simulink model-based design + Tech Talks.",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "r/ROS",
+              "url": "https://www.reddit.com/r/ROS/",
+              "platform": "Reddit",
+              "description": "ROS community Q&A.",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "awesome-ros2",
+              "url": "https://github.com/fkromer/awesome-ros2",
+              "platform": "GitHub",
+              "description": "Curated ROS 2 resources.",
+              "difficulty": "Intermediate",
+              "free": true
+            }
+          ]
+        },
+        {
+          "slug": "hardware-drones",
+          "name": "Hardware & Drones",
+          "description": "Real robots you can build on + drone autopilots.",
+          "image": "https://images.unsplash.com/photo-1535378917042-10a22c95931a?auto=format&fit=crop&w=1200&q=70",
+          "links": [
+            {
+              "title": "TurtleBot",
+              "url": "https://www.turtlebot.com/",
+              "platform": "Official",
+              "description": "Standard educational mobile robot.",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "ArduPilot",
+              "url": "https://github.com/ArduPilot/ardupilot",
+              "platform": "GitHub",
+              "description": "Open-source autopilot firmware. 14.9k stars.",
+              "difficulty": "Advanced",
+              "free": true,
+              "stars": "14.9k"
+            },
+            {
+              "title": "PX4 Autopilot",
+              "url": "https://github.com/PX4/PX4-Autopilot",
+              "platform": "GitHub",
+              "description": "Pro-grade open drone autopilot. 11.5k stars.",
+              "difficulty": "Advanced",
+              "free": true,
+              "stars": "11.5k"
+            },
+            {
+              "title": "Betaflight",
+              "url": "https://github.com/betaflight/betaflight",
+              "platform": "GitHub",
+              "description": "FPV racing drone firmware. 10.9k stars.",
+              "difficulty": "Intermediate",
+              "free": true,
+              "stars": "10.9k"
+            },
+            {
+              "title": "Autoware",
+              "url": "https://github.com/autowarefoundation/autoware",
+              "platform": "GitHub",
+              "description": "Open-source autonomous driving stack. 11.4k stars.",
+              "difficulty": "Advanced",
+              "free": true,
+              "stars": "11.4k"
+            },
+            {
+              "title": "OpenDroneMap",
+              "url": "https://github.com/OpenDroneMap/ODM",
+              "platform": "GitHub",
+              "description": "Drone mapping → ortho/DEM/pointcloud. 6k stars.",
+              "difficulty": "Intermediate",
+              "free": true,
+              "stars": "6k"
+            },
+            {
+              "title": "Gobot",
+              "url": "https://github.com/hybridgroup/gobot",
+              "platform": "GitHub",
+              "description": "Go framework for robotics + IoT. 9.4k stars.",
+              "difficulty": "Intermediate",
+              "free": true,
+              "stars": "9.4k"
+            },
+            {
+              "title": "Darknet (YOLO)",
+              "url": "https://github.com/AlexeyAB/darknet",
+              "platform": "GitHub",
+              "description": "Real-time object detection. 22.2k stars.",
+              "difficulty": "Advanced",
+              "free": true,
+              "stars": "22.2k"
+            },
+            {
+              "title": "Boston Dynamics Spot SDK",
+              "url": "https://dev.bostondynamics.com/",
+              "platform": "GitHub",
+              "description": "Spot robot developer SDK.",
+              "difficulty": "Advanced",
+              "free": true
+            },
+            {
+              "title": "James Bruton",
+              "url": "https://www.youtube.com/@JamesBruton",
+              "platform": "YouTube",
+              "description": "Mechanical robotics project inspiration. 1.1M subs.",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "Tiziano Fiorenzani",
+              "url": "https://www.youtube.com/@TizianoFiorenzani",
+              "platform": "YouTube",
+              "description": "Drone autonomy + OpenCV pipelines.",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "r/drones",
+              "url": "https://www.reddit.com/r/drones/",
+              "platform": "Reddit",
+              "description": "Drone builders & developers.",
+              "difficulty": "Intermediate",
+              "free": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "cybersecurity",
+      "name": "Cybersecurity",
+      "shortName": "Cybersecurity",
+      "tagline": "Offense, defense, CTFs, pentesting",
+      "description": "Learn by breaking things (legally). Hands-on labs matter more than lectures. Includes the most-starred security tools on GitHub and Reddit's canonical 'How to get started' recommendations.",
+      "heroImage": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1200&q=70",
+      "accent": "from-rose-500 to-red-700",
+      "topics": [
+        {
+          "slug": "foundations",
+          "name": "Foundations",
+          "description": "Networking, OS, and security fundamentals.",
+          "image": "https://images.unsplash.com/photo-1563206767-5b18f218e8de?auto=format&fit=crop&w=1200&q=70",
+          "links": [
+            {
+              "title": "SANS Cyber Aces",
+              "url": "https://www.sans.org/cyberaces/",
+              "platform": "Official",
+              "description": "OS, networking, sysadmin foundations.",
+              "difficulty": "Beginner",
+              "free": true
+            },
+            {
+              "title": "Professor Messer",
+              "url": "https://www.professormesser.com/",
+              "platform": "YouTube",
+              "description": "CompTIA Security+/Network+/A+ — Reddit's canonical free path.",
+              "difficulty": "Beginner",
+              "free": true
+            },
+            {
+              "title": "OWASP",
+              "url": "https://owasp.org/",
+              "platform": "Official",
+              "description": "Authoritative web app security — Top 10, cheat sheets.",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "OWASP CheatSheetSeries",
+              "url": "https://github.com/OWASP/CheatSheetSeries",
+              "platform": "GitHub",
+              "description": "OWASP's canonical defense recipes. 31.8k stars.",
+              "difficulty": "Beginner",
+              "free": true,
+              "stars": "31.8k"
+            },
+            {
+              "title": "book-of-secret-knowledge",
+              "url": "https://github.com/trimstray/the-book-of-secret-knowledge",
+              "platform": "GitHub",
+              "description": "Biggest security/sysadmin awesome list. 215.9k stars.",
+              "difficulty": "Beginner",
+              "free": true,
+              "stars": "215.9k"
+            },
+            {
+              "title": "Awesome-Hacking (Hack-with-Github)",
+              "url": "https://github.com/Hack-with-Github/Awesome-Hacking",
+              "platform": "GitHub",
+              "description": "Canonical hacking awesome-list. 110.6k stars.",
+              "difficulty": "Beginner",
+              "free": true,
+              "stars": "110.6k"
+            },
+            {
+              "title": "h4cker (Santos)",
+              "url": "https://github.com/The-Art-of-Hacking/h4cker",
+              "platform": "GitHub",
+              "description": "Structured cybersecurity study materials. 26k stars.",
+              "difficulty": "Beginner",
+              "free": true,
+              "stars": "26k"
+            },
+            {
+              "title": "awesome-osint",
+              "url": "https://github.com/jivoi/awesome-osint",
+              "platform": "GitHub",
+              "description": "OSINT tools + techniques. 25.9k stars.",
+              "difficulty": "Beginner",
+              "free": true,
+              "stars": "25.9k"
+            },
+            {
+              "title": "NetworkChuck",
+              "url": "https://www.youtube.com/@NetworkChuck",
+              "platform": "YouTube",
+              "description": "r/cybersecurity's top 'start here' rec. 4.5M subs.",
+              "difficulty": "Beginner",
+              "free": true,
+              "subs": "4.5M"
+            },
+            {
+              "title": "David Bombal",
+              "url": "https://www.youtube.com/@davidbombal",
+              "platform": "YouTube",
+              "description": "Cisco/Python/Linux ethical-hacker roadmap. 2.7M subs.",
+              "difficulty": "Beginner",
+              "free": true
+            },
+            {
+              "title": "HackerSploit",
+              "url": "https://www.youtube.com/@HackerSploit",
+              "platform": "YouTube",
+              "description": "Structured Linux + pentesting curriculum.",
+              "difficulty": "Beginner",
+              "free": true
+            },
+            {
+              "title": "Simply Cyber",
+              "url": "https://www.youtube.com/@SimplyCyber",
+              "platform": "YouTube",
+              "description": "Career transitions into cybersecurity.",
+              "difficulty": "Beginner",
+              "free": true
+            },
+            {
+              "title": "LinkedIn — Cybersecurity Pro",
+              "url": "https://www.linkedin.com/learning/paths/become-a-cybersecurity-professional",
+              "platform": "LinkedIn",
+              "description": "5 courses / 8hr — fundamentals + OWASP Top 10.",
+              "difficulty": "Beginner"
+            },
+            {
+              "title": "r/cybersecurity",
+              "url": "https://www.reddit.com/r/cybersecurity/",
+              "platform": "Reddit",
+              "description": "Career + news community.",
+              "difficulty": "Beginner",
+              "free": true
+            },
+            {
+              "title": "NIST Cybersecurity Framework",
+              "url": "https://www.nist.gov/cyberframework",
+              "platform": "Official",
+              "description": "Industry-standard risk framework.",
+              "difficulty": "Intermediate",
+              "free": true
+            }
+          ]
+        },
+        {
+          "slug": "hands-on-ctf",
+          "name": "Hands-On & CTFs",
+          "description": "Gamified CTF + lab platforms where you actually learn.",
+          "image": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=70",
+          "links": [
+            {
+              "title": "TryHackMe",
+              "url": "https://tryhackme.com/",
+              "platform": "Official",
+              "description": "Gamified beginner-friendly labs. Reddit's best start.",
+              "difficulty": "Beginner",
+              "free": true
+            },
+            {
+              "title": "Hack The Box",
+              "url": "https://www.hackthebox.com/",
+              "platform": "Official",
+              "description": "More advanced CTF/pentest labs.",
+              "difficulty": "Advanced",
+              "free": true
+            },
+            {
+              "title": "OverTheWire",
+              "url": "https://overthewire.org/wargames/",
+              "platform": "Official",
+              "description": "Wargames — Linux, networking, exploitation.",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "PicoCTF",
+              "url": "https://picoctf.org/",
+              "platform": "Official",
+              "description": "CMU's CTF platform — great for beginners.",
+              "difficulty": "Beginner",
+              "free": true
+            },
+            {
+              "title": "LetsDefend",
+              "url": "https://letsdefend.io/",
+              "platform": "Official",
+              "description": "Blue-team (SOC) focused labs.",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "PortSwigger Web Security Academy",
+              "url": "https://portswigger.net/web-security",
+              "platform": "Official",
+              "description": "Best free web hacking course — from Burp authors.",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "CTFtime",
+              "url": "https://ctftime.org/",
+              "platform": "Community",
+              "description": "Calendar of CTF competitions worldwide.",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "awesome-ctf",
+              "url": "https://github.com/apsdehal/awesome-ctf",
+              "platform": "GitHub",
+              "description": "CTF tools + write-ups + frameworks. 11.5k stars.",
+              "difficulty": "Advanced",
+              "free": true,
+              "stars": "11.5k"
+            },
+            {
+              "title": "IppSec",
+              "url": "https://www.youtube.com/@ippsec",
+              "platform": "YouTube",
+              "description": "Canonical HackTheBox walkthrough library.",
+              "difficulty": "Advanced",
+              "free": true
+            },
+            {
+              "title": "John Hammond",
+              "url": "https://www.youtube.com/@_JohnHammond",
+              "platform": "YouTube",
+              "description": "CTF walkthroughs + malware RE. 2M subs.",
+              "difficulty": "Intermediate",
+              "free": true,
+              "subs": "2M"
+            },
+            {
+              "title": "r/hackthebox",
+              "url": "https://www.reddit.com/r/hackthebox/",
+              "platform": "Reddit",
+              "description": "HTB writeups and hints.",
+              "difficulty": "Intermediate",
+              "free": true
+            }
+          ]
+        },
+        {
+          "slug": "offensive-tools",
+          "name": "Offensive Tools & Frameworks",
+          "description": "The most-starred red-team arsenal on GitHub.",
+          "image": "https://images.unsplash.com/photo-1510511459019-5dda7724fd87?auto=format&fit=crop&w=1200&q=70",
+          "links": [
+            {
+              "title": "Ghidra (NSA)",
+              "url": "https://github.com/NationalSecurityAgency/ghidra",
+              "platform": "GitHub",
+              "description": "NSA's free RE suite. 67.4k stars.",
+              "difficulty": "Advanced",
+              "free": true,
+              "stars": "67.4k"
+            },
+            {
+              "title": "ImHex",
+              "url": "https://github.com/WerWolv/ImHex",
+              "platform": "GitHub",
+              "description": "Hex editor for reverse engineers. 53.2k stars.",
+              "difficulty": "Intermediate",
+              "free": true,
+              "stars": "53.2k"
+            },
+            {
+              "title": "x64dbg",
+              "url": "https://github.com/x64dbg/x64dbg",
+              "platform": "GitHub",
+              "description": "Open-source Windows debugger. 48.1k stars.",
+              "difficulty": "Advanced",
+              "free": true,
+              "stars": "48.1k"
+            },
+            {
+              "title": "Metasploit Framework",
+              "url": "https://github.com/rapid7/metasploit-framework",
+              "platform": "GitHub",
+              "description": "Industry-standard pentesting framework. 38k stars.",
+              "difficulty": "Intermediate",
+              "free": true,
+              "stars": "38k"
+            },
+            {
+              "title": "sqlmap",
+              "url": "https://github.com/sqlmapproject/sqlmap",
+              "platform": "GitHub",
+              "description": "Automatic SQL injection + DB takeover. 37.1k stars.",
+              "difficulty": "Intermediate",
+              "free": true,
+              "stars": "37.1k"
+            },
+            {
+              "title": "Nuclei",
+              "url": "https://github.com/projectdiscovery/nuclei",
+              "platform": "GitHub",
+              "description": "Template-based vulnerability scanner. 28k stars.",
+              "difficulty": "Intermediate",
+              "free": true,
+              "stars": "28k"
+            },
+            {
+              "title": "PayloadsAllTheThings",
+              "url": "https://github.com/swisskyrepo/PayloadsAllTheThings",
+              "platform": "GitHub",
+              "description": "Offensive payload repo. 77k stars.",
+              "difficulty": "Advanced",
+              "free": true,
+              "stars": "77k"
+            },
+            {
+              "title": "SecLists",
+              "url": "https://github.com/danielmiessler/SecLists",
+              "platform": "GitHub",
+              "description": "Wordlists, usernames, payloads. 70.3k stars.",
+              "difficulty": "Beginner",
+              "free": true,
+              "stars": "70.3k"
+            },
+            {
+              "title": "radare2",
+              "url": "https://github.com/radareorg/radare2",
+              "platform": "GitHub",
+              "description": "Open-source RE framework. 23.5k stars.",
+              "difficulty": "Advanced",
+              "free": true,
+              "stars": "23.5k"
+            },
+            {
+              "title": "mimikatz",
+              "url": "https://github.com/gentilkiwi/mimikatz",
+              "platform": "GitHub",
+              "description": "Windows credential extraction. 21.4k stars.",
+              "difficulty": "Advanced",
+              "free": true,
+              "stars": "21.4k"
+            },
+            {
+              "title": "Impacket",
+              "url": "https://github.com/fortra/impacket",
+              "platform": "GitHub",
+              "description": "Python network protocol scripts. 15.6k stars.",
+              "difficulty": "Advanced",
+              "free": true,
+              "stars": "15.6k"
+            },
+            {
+              "title": "ffuf",
+              "url": "https://github.com/ffuf/ffuf",
+              "platform": "GitHub",
+              "description": "Fast web fuzzer in Go. 15.9k stars.",
+              "difficulty": "Intermediate",
+              "free": true,
+              "stars": "15.9k"
+            },
+            {
+              "title": "PEASS-ng",
+              "url": "https://github.com/peass-ng/PEASS-ng",
+              "platform": "GitHub",
+              "description": "Priv-esc audit scripts (linPEAS/winPEAS). 19.7k stars.",
+              "difficulty": "Intermediate",
+              "free": true,
+              "stars": "19.7k"
+            },
+            {
+              "title": "bettercap",
+              "url": "https://github.com/bettercap/bettercap",
+              "platform": "GitHub",
+              "description": "Swiss-army network attacker. 19.1k stars.",
+              "difficulty": "Advanced",
+              "free": true,
+              "stars": "19.1k"
+            },
+            {
+              "title": "MobSF",
+              "url": "https://github.com/MobSF/Mobile-Security-Framework-MobSF",
+              "platform": "GitHub",
+              "description": "Mobile pentesting/malware framework. 20.8k stars.",
+              "difficulty": "Intermediate",
+              "free": true,
+              "stars": "20.8k"
+            },
+            {
+              "title": "MITRE ATT&CK",
+              "url": "https://attack.mitre.org/",
+              "platform": "Official",
+              "description": "Threat knowledge base every defender must know.",
+              "difficulty": "Advanced",
+              "free": true
+            },
+            {
+              "title": "HackTricks",
+              "url": "https://book.hacktricks.wiki/",
+              "platform": "Official",
+              "description": "Comprehensive pentesting reference wiki.",
+              "difficulty": "Advanced",
+              "free": true
+            },
+            {
+              "title": "Offensive Security",
+              "url": "https://www.offsec.com/",
+              "platform": "Official",
+              "description": "OSCP — premier hands-on pentesting cert.",
+              "difficulty": "Advanced"
+            },
+            {
+              "title": "Metasploit Unleashed",
+              "url": "https://www.offsec.com/metasploit-unleashed/",
+              "platform": "Official",
+              "description": "Free Metasploit training.",
+              "difficulty": "Advanced",
+              "free": true
+            },
+            {
+              "title": "The Cyber Mentor",
+              "url": "https://www.youtube.com/@TCMSecurityAcademy",
+              "platform": "YouTube",
+              "description": "Ex-Marine pentester — PNPT + real-world methodology.",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "LiveOverflow",
+              "url": "https://www.youtube.com/@LiveOverflow",
+              "platform": "YouTube",
+              "description": "Binary exploitation + CTF walkthroughs.",
+              "difficulty": "Advanced",
+              "free": true
+            },
+            {
+              "title": "LinkedIn — Ethical Hacker",
+              "url": "https://www.linkedin.com/learning/paths/become-an-ethical-hacker",
+              "platform": "LinkedIn",
+              "description": "19 courses / 38hr — CEH prep.",
+              "difficulty": "Intermediate"
+            },
+            {
+              "title": "r/netsec",
+              "url": "https://www.reddit.com/r/netsec/",
+              "platform": "Reddit",
+              "description": "Technical security news + discussion.",
+              "difficulty": "Advanced",
+              "free": true
+            }
+          ]
+        },
+        {
+          "slug": "defensive-blue",
+          "name": "Defensive / Blue Team",
+          "description": "DFIR, SOC, malware analysis, and SIEM work.",
+          "image": "https://images.unsplash.com/photo-1510511459019-5dda7724fd87?auto=format&fit=crop&w=1200&q=70",
+          "links": [
+            {
+              "title": "Trivy",
+              "url": "https://github.com/aquasecurity/trivy",
+              "platform": "GitHub",
+              "description": "Container + IaC vulnerability scanner. 34.6k stars.",
+              "difficulty": "Beginner",
+              "free": true,
+              "stars": "34.6k"
+            },
+            {
+              "title": "awesome-malware-analysis",
+              "url": "https://github.com/rshipp/awesome-malware-analysis",
+              "platform": "GitHub",
+              "description": "Malware analysis tools + readings. 13.6k stars.",
+              "difficulty": "Intermediate",
+              "free": true,
+              "stars": "13.6k"
+            },
+            {
+              "title": "awesome-web-security",
+              "url": "https://github.com/qazbnm456/awesome-web-security",
+              "platform": "GitHub",
+              "description": "Web security resources. 13.3k stars.",
+              "difficulty": "Intermediate",
+              "free": true,
+              "stars": "13.3k"
+            },
+            {
+              "title": "awesome-cybersecurity-blueteam",
+              "url": "https://github.com/fabacab/awesome-cybersecurity-blueteam",
+              "platform": "GitHub",
+              "description": "Defender-focused tooling + training. 5.2k stars.",
+              "difficulty": "Intermediate",
+              "free": true,
+              "stars": "5.2k"
+            },
+            {
+              "title": "MalwareSourceCode (vxunderground)",
+              "url": "https://github.com/vxunderground/MalwareSourceCode",
+              "platform": "GitHub",
+              "description": "Study malware source (for research). 18k stars.",
+              "difficulty": "Advanced",
+              "free": true,
+              "stars": "18k"
+            },
+            {
+              "title": "Ciphey",
+              "url": "https://github.com/bee-san/Ciphey",
+              "platform": "GitHub",
+              "description": "Automated decryption tool. 21.3k stars.",
+              "difficulty": "Beginner",
+              "free": true,
+              "stars": "21.3k"
+            },
+            {
+              "title": "13Cubed",
+              "url": "https://www.youtube.com/@13Cubed",
+              "platform": "YouTube",
+              "description": "Windows forensics deep dives.",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "Security Blue Team",
+              "url": "https://www.youtube.com/@SecBlueTeam",
+              "platform": "YouTube",
+              "description": "SOC/defensive analysis skills.",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "John Hammond — LinkedIn",
+              "url": "https://www.linkedin.com/in/johnhammond010/",
+              "platform": "LinkedIn",
+              "description": "Huntress researcher — malware + DFIR posts.",
+              "difficulty": "Intermediate"
+            },
+            {
+              "title": "r/blueteamsec",
+              "url": "https://www.reddit.com/r/blueteamsec/",
+              "platform": "Reddit",
+              "description": "Blue-team engineering community.",
+              "difficulty": "Intermediate",
+              "free": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "mechanical",
+      "name": "Mechanical Engineering",
+      "shortName": "Mechanical",
+      "tagline": "Dynamics, CAD, CFD, manufacturing",
+      "description": "ME is being transformed by simulation-in-the-browser, generative design, and integration with robotics/controls.",
+      "heroImage": "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1200&q=70",
+      "accent": "from-cyan-500 to-blue-700",
+      "topics": [
+        {
+          "slug": "foundations",
+          "name": "Foundational Courses",
+          "description": "Statics, dynamics, thermodynamics, fluids.",
+          "image": "https://images.unsplash.com/photo-1581092335397-9583eb92d232?auto=format&fit=crop&w=1200&q=70",
+          "links": [
+            {
+              "title": "MIT ME on OCW",
+              "url": "https://ocw.mit.edu/search/?d=Mechanical%20Engineering",
+              "platform": "MIT OCW",
+              "description": "Full ME curriculum — statics through controls.",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "MIT 2.003SC Dynamics and Control",
+              "url": "https://ocw.mit.edu/courses/2-003sc-engineering-dynamics-fall-2011/",
+              "platform": "MIT OCW",
+              "description": "With video lectures.",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "GT Mechanics Specialization",
+              "url": "https://www.coursera.org/specializations/intro-mechanics-engineers",
+              "platform": "Coursera",
+              "description": "Wayne Whiteman's excellent mechanics series.",
+              "difficulty": "Beginner",
+              "free": true
+            },
+            {
+              "title": "The Efficient Engineer",
+              "url": "https://www.youtube.com/@TheEfficientEngineer",
+              "platform": "YouTube",
+              "description": "Beautifully animated mechanics.",
+              "difficulty": "Beginner",
+              "free": true
+            },
+            {
+              "title": "Jeff Hanson",
+              "url": "https://www.youtube.com/@1234jhanson",
+              "platform": "YouTube",
+              "description": "Texas Tech's ME GOAT — 25M+ views on statics/dynamics.",
+              "difficulty": "Beginner",
+              "free": true,
+              "subs": "240K"
+            },
+            {
+              "title": "LessBoringLectures",
+              "url": "https://www.youtube.com/@LessBoringLectures",
+              "platform": "YouTube",
+              "description": "r/MechE's fastest way to pass thermo.",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "Real Engineering",
+              "url": "https://www.youtube.com/@RealEngineering",
+              "platform": "YouTube",
+              "description": "ME-trained creator — aerospace/auto case studies. 5M subs.",
+              "difficulty": "Beginner",
+              "free": true
+            },
+            {
+              "title": "Lesics",
+              "url": "https://www.youtube.com/@Lesics",
+              "platform": "YouTube",
+              "description": "3D animations of mechanisms — Reddit's 'how does X work' link. 6M subs.",
+              "difficulty": "Beginner",
+              "free": true,
+              "subs": "6M"
+            },
+            {
+              "title": "Engineering Explained",
+              "url": "https://www.youtube.com/@EngineeringExplained",
+              "platform": "YouTube",
+              "description": "Automotive thermo, controls, drivetrains. 3.5M subs.",
+              "difficulty": "Beginner",
+              "free": true
+            },
+            {
+              "title": "Ron Hugo — Thermo",
+              "url": "https://www.youtube.com/@ronhugo6225",
+              "platform": "YouTube",
+              "description": "Full-semester thermodynamics + heat transfer.",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "Hibbeler — Engineering Mechanics",
+              "url": "https://www.pearson.com/en-us/subject-catalog/p/engineering-mechanics-statics/P200000003360",
+              "platform": "Book",
+              "description": "Standard ME statics/dynamics textbook.",
+              "difficulty": "Intermediate"
+            },
+            {
+              "title": "Shigley — Mechanical Engineering Design",
+              "url": "https://www.mheducation.com/highered/product/shigley-s-mechanical-engineering-design-budynas-nisbett/M9780073398204.html",
+              "platform": "Book",
+              "description": "The ME design canon.",
+              "difficulty": "Intermediate"
+            },
+            {
+              "title": "NCEES FE Reference Handbook",
+              "url": "https://ncees.org/exams/study-materials",
+              "platform": "Official",
+              "description": "The FE exam reference everyone needs.",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "r/MechanicalEngineering",
+              "url": "https://www.reddit.com/r/MechanicalEngineering/",
+              "platform": "Reddit",
+              "description": "Career + technical community.",
+              "difficulty": "Beginner",
+              "free": true
+            },
+            {
+              "title": "Engineer4Free",
+              "url": "https://www.engineer4free.com/",
+              "platform": "Official",
+              "description": "Free ME/CE tutorials — statics, dynamics, fluids.",
+              "difficulty": "Beginner",
+              "free": true
+            }
+          ]
+        },
+        {
+          "slug": "cad-fea-printing",
+          "name": "CAD, FEA & 3D Printing",
+          "description": "Open-source CAD, CFD/FEA, and the entire 3D-printing toolchain.",
+          "image": "https://images.unsplash.com/photo-1581093458791-9d42e2d66a2d?auto=format&fit=crop&w=1200&q=70",
+          "links": [
+            {
+              "title": "Fusion 360 for Students",
+              "url": "https://www.autodesk.com/education/students",
+              "platform": "Tool",
+              "description": "Free for students — CAD + CAM + simulation.",
+              "difficulty": "Beginner",
+              "free": true
+            },
+            {
+              "title": "Onshape for Education",
+              "url": "https://www.onshape.com/en/education/",
+              "platform": "Tool",
+              "description": "Browser-based parametric CAD, free for students.",
+              "difficulty": "Beginner",
+              "free": true
+            },
+            {
+              "title": "FreeCAD",
+              "url": "https://github.com/FreeCAD/FreeCAD",
+              "platform": "GitHub",
+              "description": "Open-source parametric CAD. 30.5k stars.",
+              "difficulty": "Intermediate",
+              "free": true,
+              "stars": "30.5k"
+            },
+            {
+              "title": "CadQuery",
+              "url": "https://github.com/CadQuery/cadquery",
+              "platform": "GitHub",
+              "description": "Code-driven parametric CAD in Python. 5k stars.",
+              "difficulty": "Intermediate",
+              "free": true,
+              "stars": "5k"
+            },
+            {
+              "title": "OpenSCAD",
+              "url": "https://github.com/openscad/openscad",
+              "platform": "GitHub",
+              "description": "Scripted 3D CAD modeler. 9.2k stars.",
+              "difficulty": "Beginner",
+              "free": true,
+              "stars": "9.2k"
+            },
+            {
+              "title": "OpenFOAM",
+              "url": "https://github.com/OpenFOAM/OpenFOAM-dev",
+              "platform": "GitHub",
+              "description": "Open-source CFD toolkit. 2k stars.",
+              "difficulty": "Advanced",
+              "free": true,
+              "stars": "2k"
+            },
+            {
+              "title": "SU2 CFD",
+              "url": "https://github.com/su2code/SU2",
+              "platform": "GitHub",
+              "description": "Multiphysics simulation suite. 1.7k stars.",
+              "difficulty": "Advanced",
+              "free": true,
+              "stars": "1.7k"
+            },
+            {
+              "title": "deal.II",
+              "url": "https://github.com/dealii/dealii",
+              "platform": "GitHub",
+              "description": "FE library for PDE solvers. 1.7k stars.",
+              "difficulty": "Advanced",
+              "free": true,
+              "stars": "1.7k"
+            },
+            {
+              "title": "MOOSE",
+              "url": "https://github.com/idaholab/moose",
+              "platform": "GitHub",
+              "description": "Idaho Lab's multiphysics FE framework. 2.2k stars.",
+              "difficulty": "Advanced",
+              "free": true,
+              "stars": "2.2k"
+            },
+            {
+              "title": "Kratos Multiphysics",
+              "url": "https://github.com/KratosMultiphysics/Kratos",
+              "platform": "GitHub",
+              "description": "Coupled multiphysics FE. 1.3k stars.",
+              "difficulty": "Advanced",
+              "free": true,
+              "stars": "1.3k"
+            },
+            {
+              "title": "Ceres Solver",
+              "url": "https://github.com/ceres-solver/ceres-solver",
+              "platform": "GitHub",
+              "description": "Large-scale nonlinear least squares. 4.5k stars.",
+              "difficulty": "Advanced",
+              "free": true,
+              "stars": "4.5k"
+            },
+            {
+              "title": "Drake (Robot Locomotion)",
+              "url": "https://github.com/RobotLocomotion/drake",
+              "platform": "GitHub",
+              "description": "Model-based design + controls. 4k stars.",
+              "difficulty": "Advanced",
+              "free": true,
+              "stars": "4k"
+            },
+            {
+              "title": "Open3D",
+              "url": "https://github.com/isl-org/Open3D",
+              "platform": "GitHub",
+              "description": "3D data processing library. 13.5k stars.",
+              "difficulty": "Intermediate",
+              "free": true,
+              "stars": "13.5k"
+            },
+            {
+              "title": "SimScale",
+              "url": "https://www.simscale.com/",
+              "platform": "Tool",
+              "description": "Free community CFD/FEA/thermal in browser.",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "ANSYS Student",
+              "url": "https://www.ansys.com/academic/students",
+              "platform": "Tool",
+              "description": "Pro-grade FEA/CFD free for students.",
+              "difficulty": "Advanced",
+              "free": true
+            },
+            {
+              "title": "Marlin Firmware",
+              "url": "https://github.com/MarlinFirmware/Marlin",
+              "platform": "GitHub",
+              "description": "Dominant open 3D-printer firmware. 17.4k stars.",
+              "difficulty": "Intermediate",
+              "free": true,
+              "stars": "17.4k"
+            },
+            {
+              "title": "Klipper",
+              "url": "https://github.com/Klipper3d/klipper",
+              "platform": "GitHub",
+              "description": "Next-gen 3D-printer firmware. 11.5k stars.",
+              "difficulty": "Intermediate",
+              "free": true,
+              "stars": "11.5k"
+            },
+            {
+              "title": "PrusaSlicer",
+              "url": "https://github.com/prusa3d/PrusaSlicer",
+              "platform": "GitHub",
+              "description": "Standard 3D-print slicer. 9k stars.",
+              "difficulty": "Beginner",
+              "free": true,
+              "stars": "9k"
+            },
+            {
+              "title": "OrcaSlicer",
+              "url": "https://github.com/SoftFever/OrcaSlicer",
+              "platform": "GitHub",
+              "description": "Community fork — most used today. 13.4k stars.",
+              "difficulty": "Beginner",
+              "free": true,
+              "stars": "13.4k"
+            },
+            {
+              "title": "Cura (Ultimaker)",
+              "url": "https://github.com/Ultimaker/Cura",
+              "platform": "GitHub",
+              "description": "Beginner-friendly slicer. 7k stars.",
+              "difficulty": "Beginner",
+              "free": true,
+              "stars": "7k"
+            },
+            {
+              "title": "OctoPrint",
+              "url": "https://github.com/OctoPrint/OctoPrint",
+              "platform": "GitHub",
+              "description": "Web UI for 3D printers. 9k stars.",
+              "difficulty": "Beginner",
+              "free": true,
+              "stars": "9k"
+            },
+            {
+              "title": "OpenRocket",
+              "url": "https://github.com/openrocket/openrocket",
+              "platform": "GitHub",
+              "description": "Rocket simulation — aerospace capstone classic. 2.7k stars.",
+              "difficulty": "Beginner",
+              "free": true,
+              "stars": "2.7k"
+            },
+            {
+              "title": "Lars Christensen",
+              "url": "https://www.youtube.com/@LarsChristensen",
+              "platform": "YouTube",
+              "description": "Top Fusion 360 educator.",
+              "difficulty": "Beginner",
+              "free": true
+            },
+            {
+              "title": "NYC CNC",
+              "url": "https://www.youtube.com/@nyccnc",
+              "platform": "YouTube",
+              "description": "Fusion 360 CAM + CNC workflows.",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "Product Design Online",
+              "url": "https://www.youtube.com/@ProductDesignOnline",
+              "platform": "YouTube",
+              "description": "Top-tier Fusion 360 tutorials.",
+              "difficulty": "Beginner",
+              "free": true
+            },
+            {
+              "title": "GrabCAD Community",
+              "url": "https://grabcad.com/library",
+              "platform": "Community",
+              "description": "Free CAD model library.",
+              "difficulty": "Beginner",
+              "free": true
+            },
+            {
+              "title": "r/cad",
+              "url": "https://www.reddit.com/r/cad/",
+              "platform": "Reddit",
+              "description": "CAD community — SolidWorks, Fusion, Onshape.",
+              "difficulty": "Beginner",
+              "free": true
+            },
+            {
+              "title": "awesome-CAE",
+              "url": "https://github.com/qd-cae/awesome-CAE",
+              "platform": "GitHub",
+              "description": "CAE/FEA/CFD curated open-source tools.",
+              "difficulty": "Intermediate",
+              "free": true
+            }
+          ]
+        },
+        {
+          "slug": "thermo-fluids",
+          "name": "Thermo, Fluids, Real-World ME",
+          "description": "Energy systems, heat transfer, and practical making.",
+          "image": "https://images.unsplash.com/photo-1565043666747-69f6646db940?auto=format&fit=crop&w=1200&q=70",
+          "links": [
+            {
+              "title": "LearnChemE",
+              "url": "https://www.youtube.com/@LearnChemE",
+              "platform": "YouTube",
+              "description": "Thermo and transport phenomena.",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "NPTEL (IIT Lectures)",
+              "url": "https://www.youtube.com/@nptelhrd",
+              "platform": "YouTube",
+              "description": "IIT semester-length lectures.",
+              "difficulty": "Advanced",
+              "free": true
+            },
+            {
+              "title": "Engineering ToolBox",
+              "url": "https://www.engineeringtoolbox.com/",
+              "platform": "Official",
+              "description": "Reference tables + formulas.",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "Incropera — Heat & Mass Transfer",
+              "url": "https://www.wiley.com/en-us/Fundamentals+of+Heat+and+Mass+Transfer-p-9781119353881",
+              "platform": "Book",
+              "description": "Classic heat transfer textbook.",
+              "difficulty": "Advanced"
+            },
+            {
+              "title": "Stuff Made Here",
+              "url": "https://www.youtube.com/@StuffMadeHere",
+              "platform": "YouTube",
+              "description": "Harvard mechatronics — basement robot builds. 4.7M subs.",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "SmarterEveryDay",
+              "url": "https://www.youtube.com/@smartereveryday",
+              "platform": "YouTube",
+              "description": "MIT-ME trained — physics intuition + fluids. 12M subs.",
+              "difficulty": "Beginner",
+              "free": true,
+              "subs": "12M"
+            },
+            {
+              "title": "Applied Science (Ben Krasnow)",
+              "url": "https://www.youtube.com/@AppliedScience",
+              "platform": "YouTube",
+              "description": "Ex-Google X — home experimental rigor.",
+              "difficulty": "Advanced",
+              "free": true
+            },
+            {
+              "title": "Practical Engineering",
+              "url": "https://www.youtube.com/@PracticalEngineeringChannel",
+              "platform": "YouTube",
+              "description": "Civil & ME infrastructure demystified.",
+              "difficulty": "Beginner",
+              "free": true
+            },
+            {
+              "title": "r/FluidMechanics",
+              "url": "https://www.reddit.com/r/FluidMechanics/",
+              "platform": "Reddit",
+              "description": "Fluids Q&A + research discussion.",
+              "difficulty": "Advanced",
+              "free": true
+            },
+            {
+              "title": "awesome-mechanical-engineering",
+              "url": "https://github.com/jnez71/awesome-mechanical-engineering",
+              "platform": "GitHub",
+              "description": "Curated ME open-source tooling.",
+              "difficulty": "Intermediate",
+              "free": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ar-vr-xr",
+      "name": "AR / VR / XR",
+      "shortName": "AR / VR / XR",
+      "tagline": "Unity, Unreal, WebXR, spatial computing",
+      "description": "XR spans virtual, augmented, mixed reality, and spatial computing — integrating 3D graphics, CV, HCI, and AI.",
+      "heroImage": "https://images.unsplash.com/photo-1593508512255-86ab42a8e620?auto=format&fit=crop&w=1200&q=70",
+      "accent": "from-violet-500 to-indigo-700",
+      "topics": [
+        {
+          "slug": "unity-unreal",
+          "name": "Unity & Unreal Development",
+          "description": "The two engines powering most production XR.",
+          "image": "https://images.unsplash.com/photo-1592478411213-6153e4ebc07d?auto=format&fit=crop&w=1200&q=70",
+          "links": [
+            {
+              "title": "Unity Learn",
+              "url": "https://learn.unity.com/",
+              "platform": "Official",
+              "description": "Official tutorials + VR dev pathway.",
+              "difficulty": "Beginner",
+              "free": true
+            },
+            {
+              "title": "Meta XR Developer Hub",
+              "url": "https://developers.meta.com/horizon/learn/",
+              "platform": "Official",
+              "description": "Meta Quest dev tutorials + samples.",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "Unreal Engine (source)",
+              "url": "https://github.com/EpicGames/UnrealEngine",
+              "platform": "GitHub",
+              "description": "Epic's C++ engine source. 33.2k stars.",
+              "difficulty": "Advanced",
+              "free": true,
+              "stars": "33.2k"
+            },
+            {
+              "title": "Unreal Online Learning",
+              "url": "https://dev.epicgames.com/community/unreal-engine/learning",
+              "platform": "Official",
+              "description": "Epic's official free courses.",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "UE VR Template Docs",
+              "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/vr-template-in-unreal-engine",
+              "platform": "Official",
+              "description": "Official VR starter template.",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "Godot Engine",
+              "url": "https://github.com/godotengine/godot",
+              "platform": "GitHub",
+              "description": "Free open-source engine. 109.7k stars.",
+              "difficulty": "Intermediate",
+              "free": true,
+              "stars": "109.7k"
+            },
+            {
+              "title": "Bevy",
+              "url": "https://github.com/bevyengine/bevy",
+              "platform": "GitHub",
+              "description": "Modern Rust game engine. 45.7k stars.",
+              "difficulty": "Advanced",
+              "free": true,
+              "stars": "45.7k"
+            },
+            {
+              "title": "MRTK Unity (Microsoft)",
+              "url": "https://github.com/microsoft/MixedRealityToolkit-Unity",
+              "platform": "GitHub",
+              "description": "Mixed reality toolkit. 6.1k stars.",
+              "difficulty": "Intermediate",
+              "free": true,
+              "stars": "6.1k"
+            },
+            {
+              "title": "AR Foundation Samples",
+              "url": "https://github.com/Unity-Technologies/arfoundation-samples",
+              "platform": "GitHub",
+              "description": "Official Unity AR samples. 3.4k stars.",
+              "difficulty": "Intermediate",
+              "free": true,
+              "stars": "3.4k"
+            },
+            {
+              "title": "Unity Robotics Hub",
+              "url": "https://github.com/Unity-Technologies/Unity-Robotics-Hub",
+              "platform": "GitHub",
+              "description": "Unity↔ROS integration samples. 2.5k stars.",
+              "difficulty": "Intermediate",
+              "free": true,
+              "stars": "2.5k"
+            },
+            {
+              "title": "Valem",
+              "url": "https://www.youtube.com/@ValemVR",
+              "platform": "YouTube",
+              "description": "r/virtualreality's most-linked Unity-XR teacher.",
+              "difficulty": "Beginner",
+              "free": true
+            },
+            {
+              "title": "Valem Tutorials",
+              "url": "https://www.youtube.com/@ValemTutorials",
+              "platform": "YouTube",
+              "description": "Structured Unity XR toolkit course.",
+              "difficulty": "Beginner",
+              "free": true
+            },
+            {
+              "title": "Justin P Barnett",
+              "url": "https://www.youtube.com/@JustinPBarnett",
+              "platform": "YouTube",
+              "description": "Multiplayer VR + Quest deployment.",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "Dilmer Valecillos",
+              "url": "https://www.youtube.com/@dilmerv",
+              "platform": "YouTube",
+              "description": "Meta Developer Advocate — MRTK + Meta XR SDK.",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "Unreal Sensei",
+              "url": "https://www.youtube.com/@UnrealSensei",
+              "platform": "YouTube",
+              "description": "r/unrealengine's top beginner rec. 1.2M subs.",
+              "difficulty": "Beginner",
+              "free": true,
+              "subs": "1.2M"
+            },
+            {
+              "title": "Virtus Learning Hub",
+              "url": "https://www.youtube.com/@VirtusEdu",
+              "platform": "YouTube",
+              "description": "UE4/UE5 Blueprint gameplay systems.",
+              "difficulty": "Beginner",
+              "free": true
+            },
+            {
+              "title": "Matt Workman",
+              "url": "https://www.youtube.com/@mattworkman",
+              "platform": "YouTube",
+              "description": "UE virtual production for filmmakers.",
+              "difficulty": "Advanced",
+              "free": true
+            },
+            {
+              "title": "Code Monkey",
+              "url": "https://www.youtube.com/@CodeMonkeyUnity",
+              "platform": "YouTube",
+              "description": "r/Unity3D staple — C# + complete course playlists.",
+              "difficulty": "Beginner",
+              "free": true
+            },
+            {
+              "title": "Jason Weimann",
+              "url": "https://www.youtube.com/@Unity3dCollege",
+              "platform": "YouTube",
+              "description": "Senior Unity engineer — architecture patterns.",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "Sebastian Lague",
+              "url": "https://www.youtube.com/@SebastianLague",
+              "platform": "YouTube",
+              "description": "r/gamedev's most-upvoted 'how to build X'. 1.7M subs.",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "Freya Holmér",
+              "url": "https://www.youtube.com/@acegikmo",
+              "platform": "YouTube",
+              "description": "Shader Forge / Shapes creator — shader + math essays.",
+              "difficulty": "Advanced",
+              "free": true
+            },
+            {
+              "title": "LinkedIn — AR/VR Unreal",
+              "url": "https://www.linkedin.com/learning/paths/getting-started-in-ar-vr-using-unreal-engine",
+              "platform": "LinkedIn",
+              "description": "12hr VR + real-time rendering path.",
+              "difficulty": "Beginner"
+            },
+            {
+              "title": "LinkedIn — Unity Certification",
+              "url": "https://www.linkedin.com/learning/paths/prepare-for-unity-certification",
+              "platform": "LinkedIn",
+              "description": "15hr C# + UI + animation prep.",
+              "difficulty": "Beginner"
+            },
+            {
+              "title": "r/unrealengine",
+              "url": "https://www.reddit.com/r/unrealengine/",
+              "platform": "Reddit",
+              "description": "UE developer community.",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "r/Unity3D",
+              "url": "https://www.reddit.com/r/Unity3D/",
+              "platform": "Reddit",
+              "description": "Unity dev community.",
+              "difficulty": "Intermediate",
+              "free": true
+            }
+          ]
+        },
+        {
+          "slug": "webxr-3d",
+          "name": "WebXR & 3D Graphics",
+          "description": "No-install browser XR + the JS 3D stack.",
+          "image": "https://images.unsplash.com/photo-1633356122544-f134324a6cee?auto=format&fit=crop&w=1200&q=70",
+          "links": [
+            {
+              "title": "Three.js",
+              "url": "https://github.com/mrdoob/three.js",
+              "platform": "GitHub",
+              "description": "JS 3D library. 112.1k stars.",
+              "difficulty": "Intermediate",
+              "free": true,
+              "stars": "112.1k"
+            },
+            {
+              "title": "react-three-fiber",
+              "url": "https://github.com/pmndrs/react-three-fiber",
+              "platform": "GitHub",
+              "description": "React renderer for Three.js. 30.6k stars.",
+              "difficulty": "Intermediate",
+              "free": true,
+              "stars": "30.6k"
+            },
+            {
+              "title": "drei",
+              "url": "https://github.com/pmndrs/drei",
+              "platform": "GitHub",
+              "description": "Helpers for react-three-fiber. 9.6k stars.",
+              "difficulty": "Intermediate",
+              "free": true,
+              "stars": "9.6k"
+            },
+            {
+              "title": "pmndrs/xr",
+              "url": "https://github.com/pmndrs/xr",
+              "platform": "GitHub",
+              "description": "React WebXR components. 2.6k stars.",
+              "difficulty": "Intermediate",
+              "free": true,
+              "stars": "2.6k"
+            },
+            {
+              "title": "Babylon.js",
+              "url": "https://github.com/BabylonJS/Babylon.js",
+              "platform": "GitHub",
+              "description": "Microsoft's web 3D/XR engine. 25.4k stars.",
+              "difficulty": "Intermediate",
+              "free": true,
+              "stars": "25.4k"
+            },
+            {
+              "title": "A-Frame",
+              "url": "https://github.com/aframevr/aframe",
+              "platform": "GitHub",
+              "description": "HTML-like VR/AR framework. 17.5k stars.",
+              "difficulty": "Beginner",
+              "free": true,
+              "stars": "17.5k"
+            },
+            {
+              "title": "PlayCanvas",
+              "url": "https://github.com/playcanvas/engine",
+              "platform": "GitHub",
+              "description": "Browser-based WebGL game engine. 14.8k stars.",
+              "difficulty": "Intermediate",
+              "free": true,
+              "stars": "14.8k"
+            },
+            {
+              "title": "Blender (source)",
+              "url": "https://github.com/blender/blender",
+              "platform": "GitHub",
+              "description": "Industry-standard open 3D DCC. 18.2k stars.",
+              "difficulty": "Intermediate",
+              "free": true,
+              "stars": "18.2k"
+            },
+            {
+              "title": "model-viewer (Google)",
+              "url": "https://github.com/google/model-viewer",
+              "platform": "GitHub",
+              "description": "Web component for glTF + AR. 8k stars.",
+              "difficulty": "Beginner",
+              "free": true,
+              "stars": "8k"
+            },
+            {
+              "title": "Khronos glTF",
+              "url": "https://github.com/KhronosGroup/glTF",
+              "platform": "GitHub",
+              "description": "Canonical 3D asset spec. 7.7k stars.",
+              "difficulty": "Intermediate",
+              "free": true,
+              "stars": "7.7k"
+            },
+            {
+              "title": "glTF Sample Models",
+              "url": "https://github.com/KhronosGroup/glTF-Sample-Models",
+              "platform": "GitHub",
+              "description": "Reference glTF assets. 3.5k stars.",
+              "difficulty": "Beginner",
+              "free": true,
+              "stars": "3.5k"
+            },
+            {
+              "title": "Pixar OpenUSD",
+              "url": "https://github.com/PixarAnimationStudios/OpenUSD",
+              "platform": "GitHub",
+              "description": "Universal Scene Description. 7.2k stars.",
+              "difficulty": "Advanced",
+              "free": true,
+              "stars": "7.2k"
+            },
+            {
+              "title": "VTK (Kitware)",
+              "url": "https://github.com/Kitware/VTK",
+              "platform": "GitHub",
+              "description": "Scientific 3D visualization library. 3.1k stars.",
+              "difficulty": "Advanced",
+              "free": true,
+              "stars": "3.1k"
+            },
+            {
+              "title": "immersive-web samples",
+              "url": "https://immersive-web.github.io/webxr-samples/",
+              "platform": "Official",
+              "description": "Official WebXR sample code.",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "Three.js Journey",
+              "url": "https://threejs-journey.com/",
+              "platform": "Official",
+              "description": "The most recommended Three.js course.",
+              "difficulty": "Intermediate"
+            },
+            {
+              "title": "Blender Guru",
+              "url": "https://www.youtube.com/@blenderguru",
+              "platform": "YouTube",
+              "description": "The famous Donut Tutorial has taught millions.",
+              "difficulty": "Beginner",
+              "free": true
+            },
+            {
+              "title": "r/threejs",
+              "url": "https://www.reddit.com/r/threejs/",
+              "platform": "Reddit",
+              "description": "Three.js community.",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "awesome-webxr",
+              "url": "https://github.com/msub2/awesome-webxr",
+              "platform": "GitHub",
+              "description": "Curated WebXR tools.",
+              "difficulty": "Intermediate",
+              "free": true
+            }
+          ]
+        },
+        {
+          "slug": "mobile-ar-spatial",
+          "name": "Mobile AR & Spatial Computing",
+          "description": "AR for phones + Vision Pro frontier.",
+          "image": "https://images.unsplash.com/photo-1581833971358-2c8b550f87b3?auto=format&fit=crop&w=1200&q=70",
+          "links": [
+            {
+              "title": "Google ARCore",
+              "url": "https://developers.google.com/ar",
+              "platform": "Official",
+              "description": "Android AR SDK.",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "ARCore Android SDK",
+              "url": "https://github.com/google-ar/arcore-android-sdk",
+              "platform": "GitHub",
+              "description": "Official ARCore SDK source. 5.2k stars.",
+              "difficulty": "Intermediate",
+              "free": true,
+              "stars": "5.2k"
+            },
+            {
+              "title": "Apple ARKit",
+              "url": "https://developer.apple.com/augmented-reality/",
+              "platform": "Official",
+              "description": "iOS AR platform.",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "Niantic 8th Wall",
+              "url": "https://www.8thwall.com/",
+              "platform": "Official",
+              "description": "Browser-based AR — iOS + Android.",
+              "difficulty": "Intermediate"
+            },
+            {
+              "title": "Snap Lens Studio",
+              "url": "https://ar.snap.com/lens-studio",
+              "platform": "Official",
+              "description": "Fastest way to ship AR filters.",
+              "difficulty": "Beginner",
+              "free": true
+            },
+            {
+              "title": "awesome-ARKit",
+              "url": "https://github.com/olucurious/Awesome-ARKit",
+              "platform": "GitHub",
+              "description": "Curated ARKit projects.",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "Apple visionOS Developer",
+              "url": "https://developer.apple.com/visionos/",
+              "platform": "Official",
+              "description": "Apple's spatial platform.",
+              "difficulty": "Advanced",
+              "free": true
+            },
+            {
+              "title": "OpenXR (Khronos)",
+              "url": "https://www.khronos.org/openxr/",
+              "platform": "Official",
+              "description": "Cross-platform XR standard.",
+              "difficulty": "Advanced",
+              "free": true
+            },
+            {
+              "title": "webxr (W3C)",
+              "url": "https://github.com/immersive-web/webxr",
+              "platform": "GitHub",
+              "description": "WebXR spec + tests. 3.1k stars.",
+              "difficulty": "Advanced",
+              "free": true,
+              "stars": "3.1k"
+            },
+            {
+              "title": "Vulkan Samples (Khronos)",
+              "url": "https://github.com/KhronosGroup/Vulkan-Samples",
+              "platform": "GitHub",
+              "description": "Official Vulkan sample code. 5.2k stars.",
+              "difficulty": "Advanced",
+              "free": true,
+              "stars": "5.2k"
+            },
+            {
+              "title": "NVIDIA Omniverse",
+              "url": "https://www.nvidia.com/en-us/omniverse/",
+              "platform": "Tool",
+              "description": "Real-time 3D collaboration + digital twins.",
+              "difficulty": "Advanced",
+              "free": true
+            },
+            {
+              "title": "nerfstudio",
+              "url": "https://github.com/nerfstudio-project/nerfstudio",
+              "platform": "GitHub",
+              "description": "Framework for NeRFs + neural 3D. 11.5k stars.",
+              "difficulty": "Advanced",
+              "free": true,
+              "stars": "11.5k"
+            },
+            {
+              "title": "threestudio",
+              "url": "https://github.com/threestudio-project/threestudio",
+              "platform": "GitHub",
+              "description": "Text/image to 3D — diffusion-based. 7k stars.",
+              "difficulty": "Advanced",
+              "free": true,
+              "stars": "7k"
+            },
+            {
+              "title": "Instant-NGP (NeRFs)",
+              "url": "https://github.com/NVlabs/instant-ngp",
+              "platform": "GitHub",
+              "description": "NVIDIA's fast NeRF implementation.",
+              "difficulty": "Advanced",
+              "free": true
+            },
+            {
+              "title": "Gaussian Splatting",
+              "url": "https://github.com/graphdeco-inria/gaussian-splatting",
+              "platform": "GitHub",
+              "description": "The technique replacing NeRFs.",
+              "difficulty": "Advanced",
+              "free": true
+            },
+            {
+              "title": "Meta Quest 3",
+              "url": "https://www.meta.com/quest/",
+              "platform": "Official",
+              "description": "Standard dev target — $300-500.",
+              "difficulty": "Intermediate"
+            },
+            {
+              "title": "Unity Discord",
+              "url": "https://discord.gg/unity",
+              "platform": "Community",
+              "description": "Official Unity + XR Discord.",
+              "difficulty": "Beginner",
+              "free": true
+            },
+            {
+              "title": "r/augmentedreality",
+              "url": "https://www.reddit.com/r/augmentedreality/",
+              "platform": "Reddit",
+              "description": "AR dev + industry news.",
+              "difficulty": "Intermediate",
+              "free": true
+            },
+            {
+              "title": "r/virtualreality",
+              "url": "https://www.reddit.com/r/virtualreality/",
+              "platform": "Reddit",
+              "description": "Largest VR community.",
+              "difficulty": "Beginner",
+              "free": true
+            },
+            {
+              "title": "r/WebXR",
+              "url": "https://www.reddit.com/r/webxr/",
+              "platform": "Reddit",
+              "description": "WebXR dev community.",
+              "difficulty": "Intermediate",
+              "free": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "communities": [
+    {
+      "title": "GitHub Student Developer Pack",
+      "url": "https://education.github.com/pack",
+      "platform": "Official",
+      "description": "$200K+ of free dev tools for verified students.",
+      "difficulty": "Beginner",
+      "free": true
+    },
+    {
+      "title": "Hackaday",
+      "url": "https://hackaday.com/",
+      "platform": "Community",
+      "description": "Project documentation and hardware hacking community.",
+      "difficulty": "Intermediate",
+      "free": true
+    },
+    {
+      "title": "Instructables",
+      "url": "https://www.instructables.com/",
+      "platform": "Community",
+      "description": "Step-by-step DIY projects across all disciplines.",
+      "difficulty": "Beginner",
+      "free": true
+    },
+    {
+      "title": "Adafruit Learn",
+      "url": "https://learn.adafruit.com/",
+      "platform": "Official",
+      "description": "High-quality electronics tutorials for every level.",
+      "difficulty": "Beginner",
+      "free": true
+    },
+    {
+      "title": "SparkFun Tutorials",
+      "url": "https://learn.sparkfun.com/tutorials",
+      "platform": "Official",
+      "description": "Electronics tutorials with associated kits.",
+      "difficulty": "Beginner",
+      "free": true
+    },
+    {
+      "title": "IEEE Student Branches",
+      "url": "https://www.ieee.org/membership/students/index.html",
+      "platform": "Community",
+      "description": "Campus chapters — papers, conferences, scholarships.",
+      "difficulty": "Beginner"
+    },
+    {
+      "title": "FIRST Robotics",
+      "url": "https://www.firstinspires.org/",
+      "platform": "Community",
+      "description": "Robotics competitions with university teams.",
+      "difficulty": "Beginner"
+    },
+    {
+      "title": "Formula SAE",
+      "url": "https://www.sae.org/attend/student-events",
+      "platform": "Community",
+      "description": "Build race cars — classic ME resume item.",
+      "difficulty": "Intermediate"
+    },
+    {
+      "title": "Challenge.gov",
+      "url": "https://www.challenge.gov/",
+      "platform": "Official",
+      "description": "US gov engineering challenges with real prize money.",
+      "difficulty": "Advanced",
+      "free": true
+    },
+    {
+      "title": "Kaggle Competitions",
+      "url": "https://www.kaggle.com/competitions",
+      "platform": "Official",
+      "description": "ML competitions incl. student-only tracks.",
+      "difficulty": "Intermediate",
+      "free": true
+    },
+    {
+      "title": "Hack Club",
+      "url": "https://hackclub.com/",
+      "platform": "Community",
+      "description": "Global high-school/undergrad maker + hackathon network.",
+      "difficulty": "Beginner",
+      "free": true
+    },
+    {
+      "title": "MLH (Major League Hacking)",
+      "url": "https://mlh.io/",
+      "platform": "Community",
+      "description": "Official hackathon league — 300+ events/year.",
+      "difficulty": "Beginner",
+      "free": true
+    }
+  ],
+  "linkedInCreators": [
+    {
+      "title": "Andrew Ng",
+      "url": "https://www.linkedin.com/in/andrewyng/",
+      "platform": "LinkedIn",
+      "description": "DeepLearning.AI founder — 1.5M+ followers. ML foundations.",
+      "difficulty": "Beginner"
+    },
+    {
+      "title": "Allie K. Miller",
+      "url": "https://www.linkedin.com/in/alliekmiller/",
+      "platform": "LinkedIn",
+      "description": "2M followers — AI strategy, productionizing ML.",
+      "difficulty": "Intermediate"
+    },
+    {
+      "title": "Bernard Marr",
+      "url": "https://www.linkedin.com/in/bernardmarr/",
+      "platform": "LinkedIn",
+      "description": "AI, big data, digital transformation explainers.",
+      "difficulty": "Beginner"
+    },
+    {
+      "title": "Cassie Kozyrkov",
+      "url": "https://www.linkedin.com/in/kozyrkov/",
+      "platform": "LinkedIn",
+      "description": "Ex-Google Chief Decision Scientist — stats for practitioners.",
+      "difficulty": "Intermediate"
+    },
+    {
+      "title": "Alex Xu",
+      "url": "https://www.linkedin.com/in/alexxubyte/",
+      "platform": "LinkedIn",
+      "description": "System design + interview prep — ByteByteGo.",
+      "difficulty": "Intermediate"
+    },
+    {
+      "title": "John Hammond",
+      "url": "https://www.linkedin.com/in/johnhammond010/",
+      "platform": "LinkedIn",
+      "description": "Huntress — malware, CTF walkthroughs, DFIR.",
+      "difficulty": "Intermediate"
+    },
+    {
+      "title": "Brij Kishore Pandey",
+      "url": "https://www.linkedin.com/in/brijpandeyji/",
+      "platform": "LinkedIn",
+      "description": "Principal Engineer ADP — data engineering, Kafka, AWS.",
+      "difficulty": "Intermediate"
+    },
+    {
+      "title": "Zain Kahn",
+      "url": "https://www.linkedin.com/in/zainkahn/",
+      "platform": "LinkedIn",
+      "description": "Superhuman newsletter — AI productivity + prompts.",
+      "difficulty": "Beginner"
+    },
+    {
+      "title": "Damien Benveniste",
+      "url": "https://www.linkedin.com/in/damienbenveniste/",
+      "platform": "LinkedIn",
+      "description": "Ex-Meta ML TL — production ML + LLM orchestration.",
+      "difficulty": "Advanced"
+    },
+    {
+      "title": "Santiago Valdarrama",
+      "url": "https://www.linkedin.com/in/svpino/",
+      "platform": "LinkedIn",
+      "description": "ml.school — production-first ML engineering.",
+      "difficulty": "Intermediate"
+    },
+    {
+      "title": "Nick Singh",
+      "url": "https://www.linkedin.com/in/nick-singh-tech/",
+      "platform": "LinkedIn",
+      "description": "DataLemur CEO — SQL + data interview prep.",
+      "difficulty": "Beginner"
+    },
+    {
+      "title": "Kunal Kushwaha",
+      "url": "https://www.linkedin.com/in/kunal-kushwaha/",
+      "platform": "LinkedIn",
+      "description": "CAST AI — DSA, open source, Kubernetes.",
+      "difficulty": "Beginner"
+    },
+    {
+      "title": "Umar Jamil",
+      "url": "https://www.linkedin.com/in/ujamil/",
+      "platform": "LinkedIn",
+      "description": "Mistral AI — transformer internals + LLM math.",
+      "difficulty": "Advanced"
+    },
+    {
+      "title": "Aleksa Gordic",
+      "url": "https://www.linkedin.com/in/aleksagordic/",
+      "platform": "LinkedIn",
+      "description": "Ex-DeepMind — LLM pretraining, JAX tutorials.",
+      "difficulty": "Advanced"
+    },
+    {
+      "title": "Daniel Bourke",
+      "url": "https://www.linkedin.com/in/mrdbourke/",
+      "platform": "LinkedIn",
+      "description": "Zero to Mastery PyTorch — open-source AI.",
+      "difficulty": "Beginner"
+    },
+    {
+      "title": "Marily Nika",
+      "url": "https://www.linkedin.com/in/marilynika/",
+      "platform": "LinkedIn",
+      "description": "Google GenAI PM — AI product thinking.",
+      "difficulty": "Intermediate"
+    }
+  ],
+  "redditThreads": [
+    {
+      "title": "A Super Harsh Guide to ML (r/MachineLearning)",
+      "url": "https://www.reddit.com/r/MachineLearning/comments/5z8110/d_a_super_harsh_guide_to_machine_learning/",
+      "platform": "Reddit",
+      "description": "3.6k upvotes — Ng's course + ESL + fast.ai.",
+      "difficulty": "Intermediate",
+      "free": true
+    },
+    {
+      "title": "The Odin Project is PHENOMENAL (r/learnprogramming)",
+      "url": "https://www.reddit.com/r/learnprogramming/comments/qtlqba/the_odin_project_is_phenomenal/",
+      "platform": "Reddit",
+      "description": "2.4k upvotes endorsing Odin vs. other bootcamps.",
+      "difficulty": "Beginner",
+      "free": true
+    },
+    {
+      "title": "Odin vs. CS50 (r/learnprogramming)",
+      "url": "https://www.reddit.com/r/learnprogramming/comments/wtf21p/which_first_the_odin_project_or_harvard_cs50/",
+      "platform": "Reddit",
+      "description": "Canonical thread comparing the two free paths.",
+      "difficulty": "Beginner",
+      "free": true
+    },
+    {
+      "title": "r/EngineeringStudents wiki",
+      "url": "https://www.reddit.com/r/EngineeringStudents/wiki/index/",
+      "platform": "Reddit",
+      "description": "Community-curated master list of engineering study resources.",
+      "difficulty": "Beginner",
+      "free": true
+    },
+    {
+      "title": "r/cscareerquestions wiki",
+      "url": "https://www.reddit.com/r/cscareerquestions/wiki/index/",
+      "platform": "Reddit",
+      "description": "Master list of CS career + interview resources.",
+      "difficulty": "Intermediate",
+      "free": true
+    },
+    {
+      "title": "r/cybersecurity — Getting Started",
+      "url": "https://www.reddit.com/r/cybersecurity/wiki/gettingstarted/",
+      "platform": "Reddit",
+      "description": "Community-written onboarding — TryHackMe, HTB, Messer.",
+      "difficulty": "Beginner",
+      "free": true
+    },
+    {
+      "title": "r/robotics FAQ",
+      "url": "https://www.reddit.com/r/robotics/wiki/faq/",
+      "platform": "Reddit",
+      "description": "Modern Robotics + ROS tutorials canonical path.",
+      "difficulty": "Intermediate",
+      "free": true
+    },
+    {
+      "title": "r/learnmath wiki",
+      "url": "https://www.reddit.com/r/learnmath/wiki/index/",
+      "platform": "Reddit",
+      "description": "Spivak, Velleman, 3B1B, PatrickJMT canon.",
+      "difficulty": "Beginner",
+      "free": true
+    }
+  ]
+}
