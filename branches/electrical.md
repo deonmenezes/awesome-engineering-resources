@@ -4,7 +4,7 @@
 
 Modern EE spans power systems, signal processing, RF, VLSI, embedded systems, and increasingly ML-on-hardware. Includes top YouTube channels and GitHub frameworks used in industry.
 
-![Electrical Engineering](https://images.unsplash.com/photo-1581092921461-eab62e97a780?auto=format&fit=crop&w=1200&q=70)
+![Electrical Engineering](../assets/branch-electrical.png)
 
 ## Contents
 

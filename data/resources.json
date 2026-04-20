@@ -6,14 +6,14 @@
       "shortName": "Foundations",
       "tagline": "Math, programming & interview prep every engineer needs",
       "description": "The shared base layer for every engineering discipline: calculus, linear algebra, probability, problem-solving, programming fundamentals, and interview preparation. Seeded from Reddit's most-upvoted threads in r/learnmath, r/learnprogramming, and r/cscareerquestions.",
-      "heroImage": "https://images.unsplash.com/photo-1509228468518-180dd4864904?auto=format&fit=crop&w=1200&q=70",
+      "heroImage": "../assets/branch-foundations.png",
       "accent": "from-sky-500 to-indigo-600",
       "topics": [
         {
           "slug": "math",
           "name": "Math & Problem Solving",
           "description": "Calculus, linear algebra, differential equations, probability.",
-          "image": "https://images.unsplash.com/photo-1635070041078-e363dbe005cb?auto=format&fit=crop&w=1200&q=70",
+          "image": "../assets/topic-foundations-math.png",
           "links": [
             {
               "title": "MIT OpenCourseWare",
@@ -149,7 +149,7 @@
           "slug": "programming",
           "name": "Programming Fundamentals",
           "description": "The programming and tooling base every engineer uses.",
-          "image": "https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=1200&q=70",
+          "image": "../assets/topic-foundations-programming.png",
           "links": [
             {
               "title": "CS50 (Harvard)",
@@ -323,7 +323,7 @@
           "slug": "interview-career",
           "name": "Interview & Career Prep",
           "description": "The canonical stack for landing a FAANG+ role — endorsed across r/cscareerquestions.",
-          "image": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1200&q=70",
+          "image": "../assets/topic-foundations-interview-career.png",
           "links": [
             {
               "title": "NeetCode",
@@ -488,14 +488,14 @@
       "shortName": "Electrical",
       "tagline": "Circuits, signals, power, RF, VLSI",
       "description": "Modern EE spans power systems, signal processing, RF, VLSI, embedded systems, and increasingly ML-on-hardware. Includes top YouTube channels and GitHub frameworks used in industry.",
-      "heroImage": "https://images.unsplash.com/photo-1581092921461-eab62e97a780?auto=format&fit=crop&w=1200&q=70",
+      "heroImage": "../assets/branch-electrical.png",
       "accent": "from-amber-500 to-red-600",
       "topics": [
         {
           "slug": "circuits",
           "name": "Foundational Circuits",
           "description": "Classic circuits theory and analysis.",
-          "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=70",
+          "image": "../assets/topic-electrical-circuits.png",
           "links": [
             {
               "title": "MIT 6.002 Circuits & Electronics",
@@ -615,7 +615,7 @@
           "slug": "signals-power-rf",
           "name": "Signals, Power & RF",
           "description": "DSP foundations, power systems, and RF analog.",
-          "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=70",
+          "image": "../assets/topic-electrical-signals-power-rf.png",
           "links": [
             {
               "title": "MIT 6.003 Signals and Systems",
@@ -711,7 +711,7 @@
           "slug": "embedded-firmware",
           "name": "Embedded / Firmware Ecosystems",
           "description": "Production-grade vendor SDKs and RTOS stacks (expanded for 2026).",
-          "image": "https://images.unsplash.com/photo-1550009158-9ebf69173e03?auto=format&fit=crop&w=1200&q=70",
+          "image": "../assets/topic-electrical-embedded-firmware.png",
           "links": [
             {
               "title": "Arduino (core)",
@@ -891,7 +891,7 @@
           "slug": "simulation-hdl",
           "name": "Simulation, PCB & FPGA Tools",
           "description": "Simulators, CAD, and HDL tooling used by professional EEs.",
-          "image": "https://images.unsplash.com/photo-1517373116369-9bdb8cdc9f62?auto=format&fit=crop&w=1200&q=70",
+          "image": "../assets/topic-electrical-simulation-hdl.png",
           "links": [
             {
               "title": "Falstad Circuit Simulator",
@@ -1029,14 +1029,14 @@
       "shortName": "Computer",
       "tagline": "Architecture, OS, compilers, systems",
       "description": "The hardware/software interface: computer architecture, operating systems, digital design, compilers, and systems programming. Includes the most-starred CS/systems repositories on GitHub.",
-      "heroImage": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=70",
+      "heroImage": "../assets/branch-computer.png",
       "accent": "from-emerald-500 to-teal-600",
       "topics": [
         {
           "slug": "architecture-os",
           "name": "Architecture & Operating Systems",
           "description": "From NAND gates to operating systems.",
-          "image": "https://images.unsplash.com/photo-1517430816045-df4b7de11d1d?auto=format&fit=crop&w=1200&q=70",
+          "image": "../assets/topic-computer-architecture-os.png",
           "links": [
             {
               "title": "Nand2Tetris",
@@ -1193,7 +1193,7 @@
           "slug": "distributed-devops",
           "name": "Distributed Systems & DevOps",
           "description": "The systems students need to know once they're working at scale.",
-          "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=70",
+          "image": "../assets/topic-computer-distributed-devops.png",
           "links": [
             {
               "title": "awesome-distributed-systems",
@@ -1264,14 +1264,14 @@
       "shortName": "AI / ML",
       "tagline": "Deep learning, LLMs, generative AI",
       "description": "The fastest-moving field in engineering. Curated across Reddit's 'Super Harsh Guide to ML' and the most-starred ML repos on GitHub.",
-      "heroImage": "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1200&q=70",
+      "heroImage": "../assets/branch-ai-ml.png",
       "accent": "from-fuchsia-500 to-purple-700",
       "topics": [
         {
           "slug": "start-here",
           "name": "Start Here — Core Courses",
           "description": "The canonical ML learning path.",
-          "image": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1200&q=70",
+          "image": "../assets/topic-ai-ml-start-here.png",
           "links": [
             {
               "title": "Andrew Ng — ML Specialization",
@@ -1456,7 +1456,7 @@
           "slug": "llms-genai",
           "name": "LLMs & Generative AI",
           "description": "The frontier of applied AI.",
-          "image": "https://images.unsplash.com/photo-1684369176170-8aa0cbe7b2d8?auto=format&fit=crop&w=1200&q=70",
+          "image": "../assets/topic-ai-ml-llms-genai.png",
           "links": [
             {
               "title": "Karpathy — Zero to Hero",
@@ -1639,7 +1639,7 @@
           "slug": "practice-frontier",
           "name": "Practice, MLOps & Frontier",
           "description": "Where to build, train, benchmark, and ship.",
-          "image": "https://images.unsplash.com/photo-1488590528505-98d2b5aba04b?auto=format&fit=crop&w=1200&q=70",
+          "image": "../assets/topic-ai-ml-practice-frontier.png",
           "links": [
             {
               "title": "Kaggle",
@@ -1797,14 +1797,14 @@
       "shortName": "Robotics",
       "tagline": "Kinematics, ROS, simulation, autonomy",
       "description": "Robotics is an integration discipline — you'll use everything from EE, CS, ME, and AI. Pick one platform; don't spread thin.",
-      "heroImage": "https://images.unsplash.com/photo-1535378917042-10a22c95931a?auto=format&fit=crop&w=1200&q=70",
+      "heroImage": "../assets/branch-robotics.png",
       "accent": "from-orange-500 to-pink-600",
       "topics": [
         {
           "slug": "foundations",
           "name": "Foundational Courses",
           "description": "The core robotics curriculum.",
-          "image": "https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&w=1200&q=70",
+          "image": "../assets/topic-robotics-foundations.png",
           "links": [
             {
               "title": "Modern Robotics (Northwestern)",
@@ -1925,7 +1925,7 @@
           "slug": "ros-sim",
           "name": "ROS, Simulation & Control",
           "description": "The software stack robots actually run.",
-          "image": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=1200&q=70",
+          "image": "../assets/topic-robotics-ros-sim.png",
           "links": [
             {
               "title": "The Construct",
@@ -2139,7 +2139,7 @@
           "slug": "hardware-drones",
           "name": "Hardware & Drones",
           "description": "Real robots you can build on + drone autopilots.",
-          "image": "https://images.unsplash.com/photo-1535378917042-10a22c95931a?auto=format&fit=crop&w=1200&q=70",
+          "image": "../assets/topic-robotics-hardware-drones.png",
           "links": [
             {
               "title": "TurtleBot",
@@ -2254,14 +2254,14 @@
       "shortName": "Cybersecurity",
       "tagline": "Offense, defense, CTFs, pentesting",
       "description": "Learn by breaking things (legally). Hands-on labs matter more than lectures. Includes the most-starred security tools on GitHub and Reddit's canonical 'How to get started' recommendations.",
-      "heroImage": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1200&q=70",
+      "heroImage": "../assets/branch-cybersecurity.png",
       "accent": "from-rose-500 to-red-700",
       "topics": [
         {
           "slug": "foundations",
           "name": "Foundations",
           "description": "Networking, OS, and security fundamentals.",
-          "image": "https://images.unsplash.com/photo-1563206767-5b18f218e8de?auto=format&fit=crop&w=1200&q=70",
+          "image": "../assets/topic-cybersecurity-foundations.png",
           "links": [
             {
               "title": "SANS Cyber Aces",
@@ -2394,7 +2394,7 @@
           "slug": "hands-on-ctf",
           "name": "Hands-On & CTFs",
           "description": "Gamified CTF + lab platforms where you actually learn.",
-          "image": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=70",
+          "image": "../assets/topic-cybersecurity-hands-on-ctf.png",
           "links": [
             {
               "title": "TryHackMe",
@@ -2492,7 +2492,7 @@
           "slug": "offensive-tools",
           "name": "Offensive Tools & Frameworks",
           "description": "The most-starred red-team arsenal on GitHub.",
-          "image": "https://images.unsplash.com/photo-1510511459019-5dda7724fd87?auto=format&fit=crop&w=1200&q=70",
+          "image": "../assets/topic-cybersecurity-offensive-tools.png",
           "links": [
             {
               "title": "Ghidra (NSA)",
@@ -2697,7 +2697,7 @@
           "slug": "defensive-blue",
           "name": "Defensive / Blue Team",
           "description": "DFIR, SOC, malware analysis, and SIEM work.",
-          "image": "https://images.unsplash.com/photo-1510511459019-5dda7724fd87?auto=format&fit=crop&w=1200&q=70",
+          "image": "../assets/topic-cybersecurity-defensive-blue.png",
           "links": [
             {
               "title": "Trivy",
@@ -2794,14 +2794,14 @@
       "shortName": "Mechanical",
       "tagline": "Dynamics, CAD, CFD, manufacturing",
       "description": "ME is being transformed by simulation-in-the-browser, generative design, and integration with robotics/controls.",
-      "heroImage": "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1200&q=70",
+      "heroImage": "../assets/branch-mechanical.png",
       "accent": "from-cyan-500 to-blue-700",
       "topics": [
         {
           "slug": "foundations",
           "name": "Foundational Courses",
           "description": "Statics, dynamics, thermodynamics, fluids.",
-          "image": "https://images.unsplash.com/photo-1581092335397-9583eb92d232?auto=format&fit=crop&w=1200&q=70",
+          "image": "../assets/topic-mechanical-foundations.png",
           "links": [
             {
               "title": "MIT ME on OCW",
@@ -2929,7 +2929,7 @@
           "slug": "cad-fea-printing",
           "name": "CAD, FEA & 3D Printing",
           "description": "Open-source CAD, CFD/FEA, and the entire 3D-printing toolchain.",
-          "image": "https://images.unsplash.com/photo-1581093458791-9d42e2d66a2d?auto=format&fit=crop&w=1200&q=70",
+          "image": "../assets/topic-mechanical-cad-fea-printing.png",
           "links": [
             {
               "title": "Fusion 360 for Students",
@@ -3179,7 +3179,7 @@
           "slug": "thermo-fluids",
           "name": "Thermo, Fluids, Real-World ME",
           "description": "Energy systems, heat transfer, and practical making.",
-          "image": "https://images.unsplash.com/photo-1565043666747-69f6646db940?auto=format&fit=crop&w=1200&q=70",
+          "image": "../assets/topic-mechanical-thermo-fluids.png",
           "links": [
             {
               "title": "LearnChemE",
@@ -3271,14 +3271,14 @@
       "shortName": "AR / VR / XR",
       "tagline": "Unity, Unreal, WebXR, spatial computing",
       "description": "XR spans virtual, augmented, mixed reality, and spatial computing — integrating 3D graphics, CV, HCI, and AI.",
-      "heroImage": "https://images.unsplash.com/photo-1593508512255-86ab42a8e620?auto=format&fit=crop&w=1200&q=70",
+      "heroImage": "../assets/branch-ar-vr-xr.png",
       "accent": "from-violet-500 to-indigo-700",
       "topics": [
         {
           "slug": "unity-unreal",
           "name": "Unity & Unreal Development",
           "description": "The two engines powering most production XR.",
-          "image": "https://images.unsplash.com/photo-1592478411213-6153e4ebc07d?auto=format&fit=crop&w=1200&q=70",
+          "image": "../assets/topic-ar-vr-xr-unity-unreal.png",
           "links": [
             {
               "title": "Unity Learn",
@@ -3491,7 +3491,7 @@
           "slug": "webxr-3d",
           "name": "WebXR & 3D Graphics",
           "description": "No-install browser XR + the JS 3D stack.",
-          "image": "https://images.unsplash.com/photo-1633356122544-f134324a6cee?auto=format&fit=crop&w=1200&q=70",
+          "image": "../assets/topic-ar-vr-xr-webxr-3d.png",
           "links": [
             {
               "title": "Three.js",
@@ -3655,7 +3655,7 @@
           "slug": "mobile-ar-spatial",
           "name": "Mobile AR & Spatial Computing",
           "description": "AR for phones + Vision Pro frontier.",
-          "image": "https://images.unsplash.com/photo-1581833971358-2c8b550f87b3?auto=format&fit=crop&w=1200&q=70",
+          "image": "../assets/topic-ar-vr-xr-mobile-ar-spatial.png",
           "links": [
             {
               "title": "Google ARCore",

@@ -4,7 +4,7 @@
 
 ME is being transformed by simulation-in-the-browser, generative design, and integration with robotics/controls.
 
-![Mechanical Engineering](https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1200&q=70)
+![Mechanical Engineering](../assets/branch-mechanical.png)
 
 ## Contents
 

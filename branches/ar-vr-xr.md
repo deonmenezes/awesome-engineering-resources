@@ -4,7 +4,7 @@
 
 XR spans virtual, augmented, mixed reality, and spatial computing — integrating 3D graphics, CV, HCI, and AI.
 
-![AR / VR / XR](https://images.unsplash.com/photo-1593508512255-86ab42a8e620?auto=format&fit=crop&w=1200&q=70)
+![AR / VR / XR](../assets/branch-ar-vr-xr.png)
 
 ## Contents
 

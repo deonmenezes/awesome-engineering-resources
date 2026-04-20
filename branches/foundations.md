@@ -4,7 +4,7 @@
 
 The shared base layer for every engineering discipline: calculus, linear algebra, probability, problem-solving, programming fundamentals, and interview preparation. Seeded from Reddit's most-upvoted threads in r/learnmath, r/learnprogramming, and r/cscareerquestions.
 
-![Universal Foundations](https://images.unsplash.com/photo-1509228468518-180dd4864904?auto=format&fit=crop&w=1200&q=70)
+![Universal Foundations](../assets/branch-foundations.png)
 
 ## Contents
 

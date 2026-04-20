@@ -4,7 +4,7 @@
 
 The fastest-moving field in engineering. Curated across Reddit's 'Super Harsh Guide to ML' and the most-starred ML repos on GitHub.
 
-![Artificial Intelligence & ML](https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1200&q=70)
+![Artificial Intelligence & ML](../assets/branch-ai-ml.png)
 
 ## Contents
 

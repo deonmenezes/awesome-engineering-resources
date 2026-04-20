@@ -4,7 +4,7 @@
 
 The hardware/software interface: computer architecture, operating systems, digital design, compilers, and systems programming. Includes the most-starred CS/systems repositories on GitHub.
 
-![Computer Engineering](https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=70)
+![Computer Engineering](../assets/branch-computer.png)
 
 ## Contents
 

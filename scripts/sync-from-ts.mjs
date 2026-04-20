@@ -29,8 +29,20 @@ writeFileSync(tmp, js, "utf8");
 
 const mod = await import(pathToFileURL(tmp).href + `?t=${Date.now()}`);
 
+// Rewrite local portfolio image paths to relative paths usable from branches/*.md.
+const rewriteImagePath = (p) =>
+  typeof p === "string" && p.startsWith("/resources/")
+    ? `../assets/${p.slice("/resources/".length)}`
+    : p;
+
+const branches = mod.branches.map((b) => ({
+  ...b,
+  heroImage: rewriteImagePath(b.heroImage),
+  topics: b.topics.map((t) => ({ ...t, image: rewriteImagePath(t.image) })),
+}));
+
 const payload = {
-  branches: mod.branches,
+  branches,
   communities: mod.communities,
   linkedInCreators: mod.linkedInCreators ?? [],
   redditThreads: mod.redditThreads ?? [],

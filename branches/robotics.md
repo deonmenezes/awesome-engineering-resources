@@ -4,7 +4,7 @@
 
 Robotics is an integration discipline — you'll use everything from EE, CS, ME, and AI. Pick one platform; don't spread thin.
 
-![Robotics](https://images.unsplash.com/photo-1535378917042-10a22c95931a?auto=format&fit=crop&w=1200&q=70)
+![Robotics](../assets/branch-robotics.png)
 
 ## Contents
 

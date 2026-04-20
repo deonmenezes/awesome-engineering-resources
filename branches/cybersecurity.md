@@ -4,7 +4,7 @@
 
 Learn by breaking things (legally). Hands-on labs matter more than lectures. Includes the most-starred security tools on GitHub and Reddit's canonical 'How to get started' recommendations.
 
-![Cybersecurity](https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1200&q=70)
+![Cybersecurity](../assets/branch-cybersecurity.png)
 
 ## Contents
 
